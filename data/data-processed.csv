@@ -1,0 +1,610 @@
+age,education_level,gender,cgpa,high_school_result,start_gaming_age,platform,attend_morning_class,daily_gaming_hours,addicted_game_type,read_newspaper,most_played_game_type,family_friends_time,feeling_no_gaming,feeling_complete_level,feeling_fail_last_level,fatigue,stress_relief,wears_glasses,sleep_period,sleep_time_12h
+21,Bachelor Level,Male,4.0,5.0,10,"Mobile, PC",Yes,4,FIFA,Not regular,Non Paid,3,negative,Excited,Excited to complete level,No,Yes,Yes,AM,2
+21,Bachelor Level,Male,3.0,5.0,11,Mobile,No,5,FREE FIRE,Not regular,Paid,1,negative,Excited,Excited to complete level,No,Yes,No,AM,2
+21,Bachelor Level,Male,3.75,5.0,12,"Mobile, PC",Yes,3,FIFA,Not regular,Non Paid,5,negative,Excited,Excited to complete level,No,Yes,Yes,AM,1
+20,Bachelor Level,Male,3.5,5.0,18,Mobile,Yes,2,FIFA,Not regular,Non Paid,7,positive,Excited,Excited to complete level,Yes,Yes,No,AM,0
+25,Bachelor Level,Male,2.0,5.0,14,Mobile,No,2,FIFA,Not regular,Non Paid,6,positive,Excited,No feeling,Yes,No,No,AM,2
+22,Bachelor Level,Male,3.5,3.33,16,"Mobile, PC",No,0,PUBG,Not regular,Paid,3,negative,Excited,Excited to complete level,Yes,Yes,Yes,AM,2
+22,Bachelor Level,Male,3.5,4.8,16,Mobile,No,3,PES,Regular,Non Paid,2,negative,Excited,Excited to complete level,No,Yes,Yes,AM,3
+23,Bachelor Level,Male,3.93,5.0,14,Mobile,Yes,5,PUBG,Not regular,Non Paid,7,neutral,Excited,Excited to complete level,No,Yes,Yes,AM,3
+22,Bachelor Level,Male,3.8,4.0,17,"Mobile, PC",Yes,2,CALL OF DUTY,Not regular,Non Paid,2,positive,Bored,No feeling,Yes,Yes,No,AM,2
+22,Bachelor Level,Male,3.61,4.67,18,Mobile,Yes,2,FIFA,Not regular,Non Paid,3,negative,Bored,Excited to complete level,No,No,No,AM,7
+22,Bachelor Level,Male,3.2,4.92,16,Mobile,Yes,2,PUBG,Not regular,Non Paid,3,positive,Excited,No feeling,Yes,No,No,AM,2
+23,Bachelor Level,Male,2.93,4.71,14,Mobile,Yes,2,PUBG,Not regular,Non Paid,2,neutral,Excited,Excited to complete level,No,Yes,No,AM,1
+22,Bachelor Level,Male,3.79,5.0,12,Mobile,Yes,2,FIFA,Not regular,Non Paid,1,positive,Excited,No feeling,Yes,Yes,No,AM,2
+23,Bachelor Level,Male,2.8,2.92,17,Mobile,Yes,1,PUBG,Not regular,Non Paid,3,positive,Bored,No feeling,No,Yes,No,AM,0
+22,Bachelor Level,Male,3.1,4.17,12,Mobile,Yes,4,PUBG,Not regular,Paid,0,positive,Excited,No feeling,No,Yes,Yes,AM,0
+21,Bachelor Level,Female,3.0,4.67,15,Mobile,Yes,1,PUBG,Not regular,Non Paid,3,positive,Excited,No feeling,No,Yes,No,AM,0
+24,Bachelor Level,Male,2.8,4.2,14,"Mobile, PC",Yes,1,PES,Not regular,Paid,3,positive,Excited,Excited to complete level,No,No,No,AM,0
+23,Bachelor Level,Male,3.73,4.08,18,Mobile,Yes,3,FREE FIRE,Not regular,Non Paid,2,negative,Excited,No feeling,No,Yes,No,AM,2
+21,Bachelor Level,Male,3.25,4.92,19,Mobile,Yes,3,PUBG,Not regular,Paid,2,negative,Excited,Excited to complete level,No,Yes,No,AM,0
+22,Bachelor Level,Male,3.67,5.0,19,Mobile,No,1,FIFA,Not regular,Non Paid,0,positive,Excited,Excited to complete level,Yes,No,No,AM,2
+23,Bachelor Level,Male,3.33,4.5,15,Mobile,Yes,2,PUBG,Regular,Non Paid,5,positive,Excited,Excited to complete level,Yes,Yes,No,AM,0
+23,Bachelor Level,Male,4.0,5.0,10,PC,No,3,CALL OF DUTY,Not regular,Non Paid,7,positive,Excited,Stressed,Yes,Yes,Yes,AM,1
+23,Bachelor Level,Male,3.0,4.08,12,Mobile,Yes,2,PUBG,Not regular,Non Paid,3,positive,Excited,Excited to complete level,Yes,No,No,AM,0
+22,Bachelor Level,Male,3.69,4.92,18,Mobile,Yes,1,FREE FIRE,Not regular,Paid,6,positive,Excited,Excited to complete level,No,Yes,No,AM,8
+24,Bachelor Level,Male,3.4,4.67,5,Mobile,No,0,FIFA,Not regular,Non Paid,0,negative,Excited,Excited to complete level,Yes,Yes,Yes,AM,1
+22,Bachelor Level,Male,4.0,5.0,15,Mobile,Yes,1,COC,Not regular,Non Paid,2,negative,Excited,Excited to complete level,Yes,Yes,Yes,PM,11
+18,Bachelor Level,Male,3.54,5.0,15,"Mobile, PC",Yes,4,PUBG,Not regular,Non Paid,1,positive,Excited,Excited to complete level,No,Yes,Yes,AM,1
+22,Bachelor Level,Male,3.7,5.0,15,PC,Yes,1,FIFA,Not regular,Non Paid,5,positive,Excited,No feeling,No,Yes,Yes,AM,1
+24,Master's Level,Male,3.6,3.17,17,Mobile,Yes,1,CALL OF DUTY,Regular,Non Paid,4,positive,Bored,Excited to complete level,Yes,No,Yes,PM,11
+21,Bachelor Level,Male,3.1,4.89,7,"Mobile, PC",No,7,PUBG,Not regular,Non Paid,1,negative,Excited,Excited to complete level,No,Yes,No,AM,4
+19,Bachelor Level,Male,3.0,5.0,13,Mobile,Yes,5,FIFA,Not regular,Non Paid,7,negative,Excited,Stressed,Yes,Yes,No,AM,7
+21,Bachelor Level,Male,3.48,5.0,12,Mobile,No,2,COC,Not regular,Non Paid,5,positive,Excited,Excited to complete level,No,No,Yes,AM,1
+21,Bachelor Level,Male,2.5,5.0,14,"Mobile, PC",Yes,1,PUBG,Regular,Non Paid,0,positive,Excited,No feeling,No,Yes,No,AM,1
+20,Bachelor Level,Male,2.33,5.0,14,"Mobile, PC",Yes,8,PUBG,Not regular,Non Paid,3,negative,Excited,Excited to complete level,Yes,Yes,No,AM,4
+20,Bachelor Level,Female,2.58,4.91,14,Mobile,No,6,CALL OF DUTY,Not regular,Non Paid,3,negative,Excited,Stressed,Yes,Yes,No,AM,1
+21,Bachelor Level,Male,2.62,3.92,12,"Mobile, PC",No,7,FIFA,Not regular,Non Paid,3,negative,Excited,Stressed,No,No,No,AM,4
+18,Bachelor Level,Male,2.5,5.0,12,Mobile,Yes,4,PUBG,Not regular,Non Paid,2,negative,Bored,Excited to complete level,Yes,Yes,No,AM,0
+22,Bachelor Level,Male,3.74,5.0,14,Mobile,Yes,1,FREE FIRE,Not regular,Non Paid,4,neutral,Excited,No feeling,No,Yes,No,AM,1
+18,Bachelor Level,Male,2.5,5.0,12,"Mobile, PC",Yes,3,PUBG,Not regular,Paid,2,negative,Excited,Excited to complete level,Yes,No,No,AM,1
+19,Bachelor Level,Male,2.89,4.81,14,Mobile,Yes,1,COC,Not regular,Non Paid,6,positive,Excited,Excited to complete level,Yes,No,No,AM,2
+23,Bachelor Level,Male,3.82,4.5,12,"Mobile, PC",Yes,1,PUBG,Not regular,Non Paid,3,positive,Bored,No feeling,No,No,No,PM,11
+22,Bachelor Level,Male,3.73,4.69,9,"Mobile, PC",Yes,2,FREE FIRE,Regular,Non Paid,4,positive,Excited,Excited to complete level,Yes,No,Yes,AM,1
+24,Master's Level,Male,3.3,5.0,16,"Mobile, PC",No,2,COC,Not regular,Non Paid,0,neutral,Bored,Stressed,No,No,Yes,AM,5
+21,Bachelor Level,Male,3.45,4.67,7,"Mobile, PC",Yes,2,FIFA,Not regular,Non Paid,5,positive,Excited,Excited to complete level,Yes,Yes,Yes,AM,3
+22,Bachelor Level,Male,3.0,5.0,5,"Mobile, PC",No,2,COC,Not regular,Non Paid,2,positive,Excited,Excited to complete level,No,Yes,No,AM,2
+21,Bachelor Level,Male,3.0,4.5,12,Mobile,Yes,2,PUBG,Not regular,Non Paid,7,positive,Excited,Excited to complete level,No,No,No,AM,0
+22,Bachelor Level,Male,3.5,5.0,17,"Mobile, PC",No,5,PUBG,Not regular,Non Paid,2,negative,Excited,Stressed,Yes,No,Yes,AM,2
+23,Bachelor Level,Male,3.54,4.5,17,PC,Yes,1,FIFA,Regular,Paid,2,positive,Bored,No feeling,No,Yes,No,AM,3
+28,Master's Level,Male,3.7,5.0,6,"Mobile, PC",Yes,2,COC,Not regular,Non Paid,1,neutral,Excited,No feeling,No,Yes,No,AM,0
+23,Bachelor Level,Male,3.22,4.34,10,Mobile,No,3,FIFA,Not regular,Paid,7,negative,Excited,No feeling,Yes,No,Yes,AM,4
+24,Bachelor Level,Male,3.91,4.58,12,Mobile,Yes,4,PUBG,Not regular,Non Paid,5,neutral,Excited,Stressed,Yes,Yes,Yes,AM,1
+21,Bachelor Level,Female,3.0,5.0,20,Mobile,Yes,1,FIFA,Not regular,Non Paid,7,positive,Excited,No feeling,No,No,No,PM,10
+24,Bachelor Level,Male,3.0,4.58,22,Mobile,No,8,PUBG,Not regular,Non Paid,4,positive,Excited,Excited to complete level,Yes,Yes,No,AM,0
+21,Bachelor Level,Male,3.0,4.67,16,"Mobile, PC",No,0,PUBG,Not regular,Non Paid,4,negative,Excited,Excited to complete level,No,Yes,No,AM,1
+25,Bachelor Level,Male,3.17,5.0,18,Mobile,Yes,1,FIFA,Not regular,Non Paid,6,positive,Excited,Stressed,No,No,No,AM,1
+23,Master's Level,Female,3.63,4.5,20,Mobile,Yes,1,COC,Not regular,Non Paid,2,negative,Bored,Stressed,Yes,Yes,No,AM,0
+24,Bachelor Level,Male,3.56,2.61,18,Mobile,Yes,2,FIFA,Not regular,Non Paid,4,positive,Excited,No feeling,Yes,Yes,No,AM,0
+27,Master's Level,Male,3.0,4.92,18,PC,Yes,0,FIFA,Not regular,Non Paid,4,positive,Bored,No feeling,No,No,No,AM,1
+25,Master's Level,Male,3.3,3.0,20,PC,Yes,1,PUBG,Regular,Non Paid,4,positive,Excited,Excited to complete level,Yes,Yes,Yes,PM,11
+23,Bachelor Level,Male,3.2,4.6,19,"Mobile, PC",Yes,4,FIFA,Regular,Non Paid,3,positive,Excited,Stressed,Yes,No,No,AM,0
+24,Bachelor Level,Male,3.1,4.5,14,"Mobile, PC",No,2,PUBG,Not regular,Non Paid,4,positive,Excited,No feeling,No,Yes,No,AM,4
+23,Bachelor Level,Male,3.17,3.67,15,Mobile,Yes,3,FREE FIRE,Not regular,Non Paid,5,positive,Excited,Excited to complete level,Yes,No,No,AM,1
+20,Bachelor Level,Male,3.3,3.0,18,Mobile,Yes,2,FIFA,Regular,Non Paid,1,negative,Excited,Stressed,Yes,Yes,Yes,PM,11
+26,Master's Level,Male,2.67,3.0,17,Mobile,No,1,FREE FIRE,Regular,Non Paid,1,negative,Excited,No feeling,Yes,Yes,No,PM,11
+22,Master's Level,Male,3.12,4.0,16,PC,No,2,PUBG,Regular,Non Paid,6,negative,Excited,Excited to complete level,Yes,No,Yes,PM,10
+19,Bachelor Level,Female,3.25,4.0,15,Mobile,Yes,4,FIFA,Regular,Non Paid,4,negative,Bored,No feeling,Yes,Yes,Yes,PM,11
+21,Bachelor Level,Female,3.3,3.0,18,"Mobile, PC",Yes,4,PUBG,Regular,Paid,7,negative,Bored,No feeling,Yes,Yes,No,AM,0
+22,Bachelor Level,Male,3.45,4.6,19,Mobile,Yes,1,FIFA,Not regular,Non Paid,2,positive,Excited,No feeling,Yes,No,No,AM,0
+25,Bachelor Level,Male,3.0,4.88,20,Mobile,Yes,6,PUBG,Not regular,Non Paid,6,negative,Bored,No feeling,Yes,Yes,No,AM,3
+22,Bachelor Level,Male,3.5,4.5,15,Mobile,Yes,2,FREE FIRE,Not regular,Non Paid,7,positive,Excited,No feeling,No,No,No,AM,2
+25,Bachelor Level,Male,3.48,3.2,16,"Mobile, PC",Yes,2,PUBG,Not regular,Non Paid,3,positive,Bored,No feeling,No,Yes,Yes,AM,1
+23,Bachelor Level,Male,3.0,3.0,20,Mobile,Yes,6,FIFA,Regular,Non Paid,6,negative,Excited,Stressed,Yes,Yes,No,PM,11
+22,Bachelor Level,Female,2.65,4.5,19,Mobile,No,5,PUBG,Regular,Paid,1,negative,Bored,Excited to complete level,Yes,Yes,No,PM,11
+20,Bachelor Level,Female,2.47,3.71,20,PC,No,6,IGA,Regular,Paid,1,negative,Bored,Stressed,Yes,No,Yes,PM,10
+30,Master's Level,Female,3.0,3.87,18,PC,Yes,6,FREE FIRE,Regular,Paid,3,negative,Excited,Stressed,Yes,No,Yes,AM,0
+20,Bachelor Level,Female,2.45,3.4,19,PC,No,3,PES,Not regular,Paid,3,negative,Excited,Stressed,Yes,Yes,Yes,PM,11
+23,Bachelor Level,Male,3.39,4.46,23,Mobile,No,6,PUBG,Not regular,Paid,3,negative,Bored,Excited to complete level,No,No,No,PM,11
+20,Bachelor Level,Male,2.49,3.04,16,Mobile,No,6,COC,Regular,Paid,3,negative,Bored,Stressed,No,No,No,AM,2
+22,Bachelor Level,Male,3.56,3.03,19,Mobile,No,2,PES,Regular,Paid,3,negative,Bored,Stressed,Yes,Yes,Yes,AM,2
+28,Master's Level,Male,2.45,4.91,20,PC,No,6,PES,Regular,Paid,3,negative,Excited,Excited to complete level,No,Yes,No,PM,11
+22,Bachelor Level,Female,3.53,4.0,19,PC,No,6,PES,Not regular,Paid,3,negative,Excited,Excited to complete level,No,Yes,No,AM,2
+22,Bachelor Level,Male,3.14,4.82,18,Mobile,Yes,6,IGA,Regular,Paid,1,negative,Excited,Excited to complete level,No,Yes,No,PM,10
+26,Master's Level,Male,3.76,4.81,19,PC,Yes,5,PUBG,Not regular,Paid,1,negative,Excited,Excited to complete level,Yes,No,No,AM,0
+28,Master's Level,Male,3.51,4.83,21,PC,No,3,FIFA,Regular,Paid,1,positive,Bored,Excited to complete level,Yes,No,Yes,AM,0
+20,Bachelor Level,Female,3.8,4.01,17,Mobile,Yes,6,PES,Not regular,Paid,3,positive,Excited,Excited to complete level,No,Yes,Yes,AM,1
+25,Bachelor Level,Female,3.47,4.0,21,Mobile,No,2,PES,Regular,Paid,3,positive,Excited,Stressed,No,Yes,Yes,PM,11
+29,Master's Level,Male,2.86,3.83,22,PC,Yes,5,COC,Regular,Paid,2,negative,Excited,No feeling,No,Yes,No,AM,1
+28,Master's Level,Female,3.61,4.41,16,Mobile,No,3,PES,Not regular,Paid,1,positive,Excited,No feeling,Yes,Yes,Yes,AM,1
+27,Master's Level,Female,3.19,4.53,18,PC,Yes,6,PES,Not regular,Paid,2,negative,Bored,Excited to complete level,Yes,No,No,PM,11
+22,Bachelor Level,Female,3.1,3.98,22,PC,Yes,2,PUBG,Regular,Paid,2,negative,Bored,Stressed,No,No,Yes,PM,10
+29,Master's Level,Female,3.86,4.0,24,Mobile,No,2,IGA,Not regular,Paid,1,negative,Bored,Excited to complete level,Yes,Yes,Yes,AM,1
+29,Master's Level,Female,3.3,4.51,22,PC,Yes,6,FREE FIRE,Not regular,Paid,3,negative,Bored,No feeling,No,Yes,Yes,PM,10
+21,Bachelor Level,Male,3.71,3.33,21,PC,No,6,PES,Regular,Paid,3,negative,Excited,Stressed,Yes,No,Yes,PM,10
+29,Master's Level,Female,3.04,4.55,20,PC,Yes,4,IGA,Not regular,Paid,2,negative,Excited,Excited to complete level,Yes,Yes,No,PM,11
+28,Master's Level,Female,3.11,4.36,18,PC,Yes,5,PUBG,Not regular,Paid,2,negative,Bored,Excited to complete level,No,No,Yes,AM,1
+25,Bachelor Level,Male,2.69,3.68,16,PC,Yes,3,FREE FIRE,Not regular,Paid,1,negative,Bored,Stressed,Yes,No,No,AM,0
+20,Bachelor Level,Female,3.94,4.25,18,PC,Yes,3,PUBG,Not regular,Paid,2,positive,Bored,Excited to complete level,No,Yes,No,PM,11
+30,Master's Level,Male,3.24,4.6,17,PC,No,2,PUBG,Regular,Paid,2,negative,Excited,No feeling,Yes,No,Yes,AM,0
+28,Master's Level,Male,3.28,4.81,17,PC,Yes,6,IGA,Not regular,Paid,3,negative,Bored,Stressed,No,Yes,Yes,AM,0
+20,Bachelor Level,Male,3.91,5.0,20,Mobile,Yes,4,PES,Not regular,Paid,2,positive,Bored,No feeling,Yes,Yes,Yes,AM,0
+24,Bachelor Level,Female,4.0,3.0,22,Mobile,Yes,3,PUBG,Regular,Paid,3,negative,Excited,Stressed,Yes,No,Yes,AM,0
+24,Bachelor Level,Female,3.02,3.11,18,PC,Yes,4,IGA,Not regular,Paid,1,negative,Excited,Stressed,Yes,Yes,Yes,AM,0
+23,Bachelor Level,Female,3.85,3.95,18,PC,No,4,FREE FIRE,Regular,Paid,2,negative,Bored,Excited to complete level,Yes,No,Yes,AM,1
+30,Master's Level,Male,3.85,3.34,17,PC,No,3,CALL OF DUTY,Regular,Paid,2,negative,Bored,No feeling,No,No,No,AM,0
+27,Master's Level,Male,3.58,4.81,24,PC,No,4,PES,Regular,Paid,2,negative,Bored,Excited to complete level,Yes,Yes,No,AM,1
+21,Bachelor Level,Male,3.54,4.51,16,Mobile,No,6,FIFA,Not regular,Paid,3,negative,Excited,Excited to complete level,No,Yes,No,PM,11
+24,Bachelor Level,Male,2.94,4.9,20,Mobile,No,5,FREE FIRE,Regular,Paid,1,negative,Excited,Stressed,Yes,Yes,No,PM,10
+26,Master's Level,Female,2.34,4.51,23,PC,No,4,COC,Regular,Paid,3,positive,Excited,No feeling,No,Yes,Yes,PM,11
+28,Master's Level,Female,2.7,4.0,22,PC,No,4,PUBG,Regular,Paid,3,negative,Bored,Excited to complete level,No,Yes,Yes,PM,10
+30,Master's Level,Male,3.87,4.2,20,PC,Yes,4,COC,Not regular,Paid,2,negative,Bored,No feeling,No,Yes,No,AM,2
+23,Bachelor Level,Female,3.08,3.51,23,Mobile,No,5,PES,Regular,Paid,3,positive,Bored,Excited to complete level,No,No,Yes,PM,10
+30,Master's Level,Female,3.84,4.83,18,Mobile,No,4,COC,Not regular,Paid,2,negative,Bored,Excited to complete level,No,Yes,No,PM,10
+27,Master's Level,Male,3.09,4.0,19,Mobile,No,6,PES,Not regular,Paid,1,negative,Bored,No feeling,Yes,No,No,AM,2
+25,Bachelor Level,Male,3.33,4.5,23,Mobile,Yes,3,PUBG,Not regular,Paid,1,negative,Excited,Excited to complete level,Yes,Yes,Yes,AM,1
+22,Bachelor Level,Female,2.99,4.81,17,PC,Yes,6,FREE FIRE,Regular,Paid,1,negative,Bored,Stressed,No,No,Yes,PM,11
+21,Bachelor Level,Female,2.72,5.0,16,PC,Yes,2,FIFA,Regular,Paid,2,negative,Excited,No feeling,Yes,Yes,No,AM,1
+29,Master's Level,Female,3.17,3.69,20,Mobile,No,3,FREE FIRE,Regular,Paid,1,negative,Excited,Excited to complete level,No,No,No,AM,0
+27,Master's Level,Male,3.57,4.52,17,Mobile,Yes,2,CALL OF DUTY,Regular,Paid,1,negative,Bored,Excited to complete level,No,No,No,PM,10
+25,Bachelor Level,Female,4.0,4.41,22,PC,Yes,5,IGA,Not regular,Paid,1,positive,Bored,No feeling,Yes,No,No,PM,11
+26,Master's Level,Female,2.68,4.49,23,PC,No,3,FREE FIRE,Regular,Paid,2,negative,Bored,Excited to complete level,No,Yes,No,PM,10
+24,Bachelor Level,Female,2.84,4.45,18,Mobile,No,4,CALL OF DUTY,Regular,Paid,2,negative,Bored,Excited to complete level,Yes,Yes,Yes,AM,1
+30,Master's Level,Female,3.21,3.77,16,Mobile,Yes,4,COC,Regular,Paid,2,negative,Bored,No feeling,Yes,No,Yes,AM,0
+25,Bachelor Level,Male,2.94,4.53,17,PC,Yes,6,IGA,Regular,Paid,1,negative,Bored,Excited to complete level,No,No,Yes,PM,11
+23,Bachelor Level,Male,3.46,3.62,21,PC,Yes,6,FREE FIRE,Regular,Paid,1,negative,Bored,No feeling,No,No,Yes,AM,2
+23,Bachelor Level,Male,2.9,3.33,20,PC,No,4,COC,Not regular,Paid,2,negative,Bored,Stressed,Yes,Yes,Yes,AM,1
+20,Bachelor Level,Male,2.32,4.2,20,Mobile,Yes,3,FIFA,Not regular,Paid,1,negative,Excited,Stressed,Yes,Yes,No,AM,1
+22,Bachelor Level,Female,3.5,3.52,22,PC,No,5,FREE FIRE,Regular,Paid,3,negative,Bored,Excited to complete level,Yes,No,Yes,AM,1
+21,Bachelor Level,Male,2.83,4.6,19,PC,No,3,PES,Regular,Paid,3,negative,Bored,Stressed,No,No,No,PM,10
+26,Master's Level,Female,2.62,3.29,22,PC,No,5,CALL OF DUTY,Not regular,Paid,2,negative,Excited,No feeling,Yes,No,No,AM,1
+30,Master's Level,Female,2.74,3.81,24,PC,Yes,5,CALL OF DUTY,Not regular,Paid,1,positive,Bored,Excited to complete level,Yes,Yes,Yes,AM,2
+29,Master's Level,Female,3.28,4.79,20,Mobile,Yes,3,COC,Regular,Paid,2,positive,Excited,Excited to complete level,Yes,No,Yes,PM,10
+27,Master's Level,Female,2.73,4.33,16,PC,No,5,PES,Not regular,Paid,3,positive,Excited,Stressed,Yes,Yes,No,PM,11
+28,Master's Level,Male,3.79,3.87,16,Mobile,No,4,CALL OF DUTY,Not regular,Paid,3,negative,Excited,No feeling,No,Yes,Yes,PM,11
+20,Bachelor Level,Female,3.73,4.85,18,Mobile,Yes,3,FIFA,Not regular,Paid,2,negative,Bored,Excited to complete level,No,Yes,Yes,PM,11
+29,Master's Level,Female,3.48,3.03,21,Mobile,Yes,3,CALL OF DUTY,Not regular,Paid,2,negative,Excited,No feeling,Yes,Yes,No,AM,2
+30,Master's Level,Male,3.53,3.04,18,PC,No,2,PUBG,Regular,Paid,3,negative,Bored,Excited to complete level,No,Yes,Yes,PM,10
+21,Bachelor Level,Male,2.95,3.14,16,PC,Yes,2,PES,Regular,Paid,3,positive,Bored,Stressed,Yes,No,Yes,PM,11
+27,Master's Level,Female,3.68,4.99,18,Mobile,Yes,6,FREE FIRE,Not regular,Paid,1,negative,Excited,Stressed,No,No,Yes,PM,11
+30,Master's Level,Female,3.99,5.0,20,Mobile,Yes,3,COC,Not regular,Paid,1,positive,Bored,Excited to complete level,Yes,No,Yes,AM,1
+27,Master's Level,Male,3.2,4.2,21,PC,No,3,PUBG,Not regular,Paid,3,negative,Bored,Stressed,No,Yes,Yes,AM,0
+22,Bachelor Level,Female,3.53,4.73,19,PC,No,6,PES,Not regular,Paid,3,negative,Excited,Excited to complete level,No,Yes,No,AM,2
+22,Bachelor Level,Male,3.14,4.21,18,Mobile,Yes,6,IGA,Regular,Paid,1,negative,Excited,Excited to complete level,No,Yes,No,PM,10
+26,Master's Level,Male,3.76,4.28,19,PC,Yes,5,PUBG,Not regular,Paid,1,negative,Excited,Excited to complete level,Yes,No,No,AM,0
+20,Bachelor Level,Female,3.8,4.0,17,Mobile,Yes,6,PES,Not regular,Paid,3,positive,Excited,Excited to complete level,No,Yes,Yes,AM,1
+25,Bachelor Level,Female,3.47,4.23,21,Mobile,No,2,PES,Regular,Paid,3,positive,Excited,Stressed,No,Yes,Yes,PM,11
+29,Master's Level,Male,2.86,3.43,22,PC,Yes,5,COC,Regular,Paid,2,negative,Excited,No feeling,No,Yes,No,AM,1
+30,Master's Level,Male,3.24,4.0,17,PC,No,2,PUBG,Regular,Paid,2,negative,Excited,No feeling,Yes,No,Yes,AM,0
+28,Master's Level,Male,3.28,5.0,17,PC,Yes,6,IGA,Not regular,Paid,3,negative,Bored,Stressed,No,Yes,Yes,AM,0
+20,Bachelor Level,Male,3.91,4.2,20,Mobile,Yes,4,PES,Not regular,Paid,2,positive,Bored,No feeling,Yes,Yes,Yes,AM,0
+27,Master's Level,Male,3.58,4.5,24,PC,No,4,PES,Regular,Paid,2,negative,Bored,Excited to complete level,Yes,Yes,No,AM,1
+24,Bachelor Level,Male,2.94,4.0,20,Mobile,No,5,FREE FIRE,Regular,Paid,1,negative,Excited,Stressed,Yes,Yes,No,PM,10
+28,Master's Level,Female,2.7,5.0,22,PC,No,4,PUBG,Regular,Paid,3,negative,Bored,Excited to complete level,No,Yes,Yes,PM,10
+30,Master's Level,Male,3.87,4.5,20,PC,Yes,4,COC,Not regular,Paid,2,negative,Bored,No feeling,No,Yes,No,AM,2
+27,Master's Level,Male,3.09,4.6,19,Mobile,No,6,PES,Not regular,Paid,1,negative,Bored,No feeling,Yes,No,No,AM,2
+25,Bachelor Level,Female,4.0,4.5,22,PC,Yes,5,IGA,Not regular,Paid,1,positive,Bored,No feeling,Yes,No,No,PM,11
+24,Bachelor Level,Female,2.84,4.0,18,Mobile,No,4,CALL OF DUTY,Regular,Paid,2,negative,Bored,Excited to complete level,Yes,Yes,Yes,AM,1
+20,Bachelor Level,Male,2.32,4.6,20,Mobile,Yes,3,FIFA,Not regular,Paid,1,negative,Excited,Stressed,Yes,Yes,No,AM,1
+21,Bachelor Level,Male,2.83,5.0,19,PC,No,3,PES,Regular,Paid,3,negative,Bored,Stressed,No,No,No,PM,10
+30,Master's Level,Female,3.99,3.5,20,Mobile,Yes,3,COC,Not regular,Paid,1,positive,Bored,Excited to complete level,Yes,No,Yes,AM,1
+27,Master's Level,Male,3.2,5.0,21,PC,No,3,PUBG,Not regular,Paid,3,negative,Bored,Stressed,No,Yes,Yes,AM,0
+21,Bachelor Level,Male,3.0,4.0,15,Mobile,No,2,PES,Not regular,Non Paid,5,positive,Excited,Excited to complete level,Yes,Yes,No,AM,2
+21,Bachelor Level,Male,3.9,5.0,16,Mobile,Yes,3,FIFA,Not regular,Non Paid,6,neutral,Excited,No feeling,Yes,No,No,AM,0
+22,Bachelor Level,Female,4.0,3.8,19,PC,Yes,4,FREE FIRE,Not regular,Non Paid,2,negative,Bored,Excited to complete level,Yes,No,No,PM,11
+26,Master's Level,Female,3.0,3.6,22,Mobile,No,2,FREE FIRE,Not regular,Paid,2,negative,Excited,Stressed,Yes,No,Yes,AM,1
+22,Bachelor Level,Female,3.0,4.0,3,PC,Yes,3,PES,Not regular,Non Paid,3,negative,Excited,No feeling,Yes,Yes,No,PM,11
+27,Master's Level,Male,3.5,5.0,20,Mobile,Yes,4,IGA,Regular,Paid,4,negative,Excited,Excited to complete level,Yes,Yes,No,AM,2
+22,Bachelor Level,Male,3.0,4.0,20,PC,Yes,3,COC,Regular,Paid,2,negative,Bored,No feeling,Yes,Yes,Yes,AM,0
+26,Master's Level,Female,3.3,4.58,22,PC,Yes,3,PUBG,Not regular,Non Paid,2,positive,Excited,Stressed,Yes,Yes,Yes,AM,1
+25,Bachelor Level,Male,3.8,5.0,22,PC,No,2,FIFA,Regular,Paid,2,negative,Excited,Excited to complete level,Yes,Yes,Yes,AM,0
+24,Bachelor Level,Male,3.0,4.63,20,Mobile,Yes,2,PUBG,Regular,Paid,2,negative,Bored,Stressed,Yes,Yes,Yes,AM,0
+26,Master's Level,Female,3.0,4.0,22,Mobile,Yes,2,PUBG,Regular,Paid,2,negative,Excited,Excited to complete level,Yes,Yes,Yes,AM,2
+24,Bachelor Level,Male,3.0,4.59,22,Mobile,Yes,3,COC,Regular,Paid,3,negative,Bored,Stressed,Yes,Yes,Yes,AM,1
+26,Master's Level,Female,4.0,3.0,22,Mobile,Yes,2,COC,Not regular,Non Paid,1,negative,Excited,Excited to complete level,Yes,Yes,Yes,AM,1
+25,Master's Level,Female,3.3,3.37,21,PC,No,3,FIFA,Not regular,Paid,3,positive,Bored,Stressed,Yes,No,Yes,AM,2
+24,Bachelor Level,Female,3.25,4.0,19,PC,Yes,6,PUBG,Regular,Non Paid,2,negative,Bored,Excited to complete level,No,Yes,Yes,AM,0
+27,Master's Level,Female,4.0,5.0,22,Mobile,No,5,CALL OF DUTY,Regular,Non Paid,3,negative,Excited,Stressed,No,No,No,PM,11
+18,Bachelor Level,Female,2.53,3.03,18,PC,No,4,PES,Regular,Paid,2,negative,Bored,No feeling,Yes,No,Yes,AM,2
+22,Bachelor Level,Female,3.19,4.29,18,PC,No,4,IGA,Not regular,Non Paid,2,negative,Bored,No feeling,No,Yes,No,AM,1
+27,Master's Level,Male,4.0,2.33,24,Mobile,No,4,PES,Not regular,Non Paid,4,negative,Excited,No feeling,No,No,Yes,PM,11
+24,Bachelor Level,Female,3.0,4.0,18,Mobile,Yes,4,PUBG,Not regular,Non Paid,4,negative,Excited,Excited to complete level,No,No,No,PM,11
+24,Bachelor Level,Female,4.0,4.04,20,Mobile,No,5,CALL OF DUTY,Not regular,Paid,3,negative,Excited,Excited to complete level,Yes,Yes,No,PM,10
+27,Master's Level,Male,2.98,4.0,22,PC,Yes,2,FIFA,Not regular,Paid,2,negative,Bored,Stressed,Yes,Yes,Yes,AM,0
+24,Bachelor Level,Female,3.25,4.43,19,Mobile,Yes,4,CALL OF DUTY,Regular,Non Paid,4,negative,Bored,No feeling,Yes,No,No,PM,11
+26,Master's Level,Female,3.96,5.0,22,PC,No,2,IGA,Not regular,Paid,4,negative,Excited,Stressed,Yes,No,No,AM,1
+21,Bachelor Level,Male,3.0,4.55,19,Mobile,No,3,FREE FIRE,Regular,Paid,2,positive,Bored,No feeling,No,No,Yes,PM,11
+26,Master's Level,Female,2.5,3.0,21,Mobile,No,3,CALL OF DUTY,Regular,Paid,2,negative,Bored,No feeling,No,No,No,PM,10
+19,Bachelor Level,Male,3.0,4.0,19,Mobile,Yes,5,PES,Regular,Non Paid,2,negative,Excited,No feeling,No,Yes,Yes,PM,10
+26,Master's Level,Male,3.0,3.18,22,Mobile,Yes,3,IGA,Not regular,Paid,3,positive,Bored,Stressed,Yes,Yes,No,AM,1
+27,Master's Level,Male,3.5,4.5,21,Mobile,No,5,COC,Regular,Paid,2,positive,Bored,No feeling,No,Yes,No,AM,1
+27,Master's Level,Male,2.76,4.75,20,Mobile,No,6,IGA,Regular,Non Paid,3,negative,Bored,Excited to complete level,Yes,No,No,PM,10
+19,Bachelor Level,Female,3.19,2.0,19,Mobile,Yes,5,FIFA,Regular,Non Paid,3,negative,Bored,No feeling,No,No,Yes,PM,11
+20,Bachelor Level,Female,3.04,4.0,20,Mobile,No,3,FIFA,Not regular,Non Paid,3,negative,Excited,Stressed,No,Yes,No,AM,1
+28,Master's Level,Male,2.75,4.0,23,PC,Yes,6,FIFA,Regular,Paid,2,positive,Bored,Stressed,Yes,No,Yes,PM,10
+20,Bachelor Level,Female,3.0,3.59,20,Mobile,No,2,IGA,Not regular,Non Paid,3,negative,Bored,Excited to complete level,Yes,Yes,Yes,PM,11
+20,Bachelor Level,Female,3.0,4.0,18,Mobile,Yes,2,FIFA,Not regular,Paid,4,negative,Excited,No feeling,Yes,Yes,Yes,PM,10
+27,Master's Level,Male,3.33,2.0,20,Mobile,Yes,5,PES,Regular,Non Paid,4,positive,Excited,No feeling,No,No,Yes,AM,1
+23,Bachelor Level,Female,3.1,5.0,20,Mobile,Yes,6,COC,Not regular,Paid,3,negative,Excited,No feeling,No,No,Yes,AM,1
+24,Bachelor Level,Female,3.0,4.5,20,Mobile,Yes,3,IGA,Regular,Non Paid,2,positive,Bored,Excited to complete level,Yes,No,No,PM,10
+23,Bachelor Level,Male,4.0,4.75,19,Mobile,Yes,6,FREE FIRE,Not regular,Paid,3,negative,Bored,No feeling,Yes,No,Yes,PM,11
+23,Bachelor Level,Male,3.02,5.0,18,PC,No,2,COC,Regular,Non Paid,4,negative,Excited,No feeling,Yes,No,Yes,AM,2
+21,Bachelor Level,Female,4.0,2.94,21,Mobile,Yes,4,PES,Not regular,Non Paid,4,negative,Excited,Stressed,Yes,Yes,No,AM,0
+27,Master's Level,Male,4.0,4.45,21,PC,No,3,IGA,Regular,Non Paid,4,positive,Bored,Excited to complete level,Yes,Yes,Yes,PM,10
+20,Bachelor Level,Male,3.21,5.0,19,PC,Yes,3,PUBG,Not regular,Paid,2,negative,Bored,Stressed,No,Yes,Yes,AM,1
+19,Bachelor Level,Male,3.0,4.0,18,PC,No,6,FIFA,Not regular,Non Paid,4,negative,Excited,Excited to complete level,No,No,No,AM,2
+28,Master's Level,Male,3.35,5.0,21,PC,No,2,FIFA,Not regular,Paid,2,negative,Excited,Stressed,Yes,No,No,AM,0
+24,Bachelor Level,Female,3.0,4.0,19,PC,No,5,PES,Regular,Non Paid,2,negative,Bored,Excited to complete level,Yes,No,No,PM,10
+19,Bachelor Level,Male,3.44,4.5,18,Mobile,No,6,FIFA,Not regular,Paid,4,positive,Excited,No feeling,No,Yes,Yes,PM,10
+27,Master's Level,Male,3.98,3.0,22,PC,Yes,4,IGA,Not regular,Paid,2,negative,Excited,No feeling,No,No,No,PM,11
+28,Master's Level,Female,3.82,4.65,20,Mobile,Yes,4,CALL OF DUTY,Not regular,Non Paid,4,positive,Bored,No feeling,No,No,Yes,AM,2
+19,Bachelor Level,Male,2.0,4.15,18,Mobile,No,6,PES,Not regular,Non Paid,2,negative,Bored,Stressed,No,No,Yes,AM,2
+23,Bachelor Level,Male,2.77,4.71,18,Mobile,Yes,3,COC,Regular,Paid,2,negative,Excited,No feeling,No,Yes,No,AM,0
+24,Bachelor Level,Female,2.0,3.75,21,PC,Yes,3,PES,Not regular,Paid,3,negative,Bored,Stressed,Yes,No,Yes,AM,2
+21,Bachelor Level,Female,4.0,4.5,20,PC,No,2,CALL OF DUTY,Regular,Paid,4,positive,Bored,No feeling,No,Yes,Yes,PM,11
+28,Master's Level,Male,3.63,4.0,20,Mobile,No,2,COC,Regular,Non Paid,4,negative,Bored,Stressed,No,No,No,PM,11
+20,Bachelor Level,Female,3.0,5.0,18,Mobile,Yes,2,FIFA,Not regular,Non Paid,4,negative,Bored,Excited to complete level,No,Yes,Yes,AM,2
+28,Master's Level,Female,4.0,5.0,21,PC,Yes,2,COC,Not regular,Non Paid,4,negative,Bored,No feeling,No,No,No,AM,0
+23,Bachelor Level,Male,2.64,4.44,21,PC,Yes,2,CALL OF DUTY,Regular,Non Paid,2,positive,Bored,Stressed,Yes,No,No,AM,1
+24,Bachelor Level,Female,2.0,4.0,20,PC,Yes,5,FREE FIRE,Not regular,Non Paid,2,negative,Excited,Stressed,Yes,Yes,No,PM,10
+24,Bachelor Level,Female,3.5,5.0,19,PC,No,3,COC,Not regular,Non Paid,4,positive,Bored,No feeling,Yes,Yes,Yes,AM,0
+21,Bachelor Level,Male,3.75,3.8,18,Mobile,No,6,COC,Not regular,Non Paid,2,negative,Bored,Excited to complete level,Yes,Yes,No,AM,2
+26,Master's Level,Male,3.69,4.28,21,Mobile,No,6,COC,Regular,Non Paid,2,negative,Excited,Stressed,Yes,No,No,PM,11
+28,Master's Level,Male,2.27,3.0,21,PC,Yes,2,CALL OF DUTY,Not regular,Paid,2,positive,Bored,Excited to complete level,No,No,Yes,PM,10
+26,Master's Level,Male,2.61,4.03,24,Mobile,Yes,6,COC,Regular,Non Paid,3,positive,Bored,Excited to complete level,Yes,No,No,AM,1
+26,Master's Level,Female,2.43,4.0,22,PC,Yes,4,COC,Not regular,Non Paid,3,negative,Bored,Excited to complete level,No,No,Yes,AM,2
+28,Master's Level,Female,2.84,4.0,21,Mobile,No,3,PES,Regular,Paid,3,negative,Excited,No feeling,No,No,Yes,AM,2
+20,Bachelor Level,Female,3.33,3.01,20,PC,No,3,FIFA,Not regular,Paid,2,negative,Excited,Stressed,No,Yes,No,PM,10
+26,Master's Level,Male,3.36,4.02,24,Mobile,Yes,5,CALL OF DUTY,Regular,Non Paid,2,positive,Excited,No feeling,No,Yes,Yes,PM,11
+21,Bachelor Level,Male,3.0,5.0,19,PC,No,4,IGA,Not regular,Paid,3,negative,Bored,Excited to complete level,No,No,No,PM,10
+21,Bachelor Level,Male,3.42,4.0,21,Mobile,Yes,3,CALL OF DUTY,Not regular,Non Paid,2,negative,Excited,No feeling,No,Yes,No,AM,2
+28,Master's Level,Male,3.0,4.0,23,Mobile,Yes,6,FREE FIRE,Regular,Non Paid,2,positive,Excited,Excited to complete level,No,Yes,Yes,AM,1
+19,Bachelor Level,Male,2.86,4.45,18,PC,No,3,IGA,Regular,Non Paid,4,negative,Bored,Stressed,Yes,No,Yes,AM,1
+19,Bachelor Level,Male,3.59,3.0,18,Mobile,No,3,CALL OF DUTY,Not regular,Paid,2,negative,Excited,Stressed,No,No,Yes,PM,11
+23,Bachelor Level,Male,3.76,4.5,18,PC,Yes,5,PES,Not regular,Non Paid,2,negative,Excited,Stressed,No,Yes,No,PM,11
+20,Bachelor Level,Male,3.71,5.0,18,Mobile,Yes,3,CALL OF DUTY,Regular,Non Paid,2,negative,Excited,Stressed,No,No,No,AM,1
+21,Bachelor Level,Female,3.84,4.0,18,PC,No,6,FREE FIRE,Regular,Non Paid,4,negative,Excited,Excited to complete level,Yes,Yes,No,AM,0
+24,Bachelor Level,Male,3.0,3.55,20,PC,No,4,FREE FIRE,Regular,Non Paid,2,positive,Excited,No feeling,No,No,No,PM,11
+22,Bachelor Level,Male,3.2,4.0,19,PC,No,6,CALL OF DUTY,Not regular,Paid,3,negative,Excited,Stressed,No,Yes,Yes,PM,10
+24,Bachelor Level,Female,3.98,5.0,20,Mobile,No,6,CALL OF DUTY,Not regular,Paid,4,negative,Bored,Stressed,No,Yes,Yes,PM,11
+22,Bachelor Level,Female,2.79,4.5,19,PC,Yes,3,FIFA,Not regular,Paid,4,negative,Bored,Excited to complete level,No,No,Yes,PM,10
+24,Bachelor Level,Male,2.4,3.98,18,PC,No,4,COC,Regular,Paid,4,negative,Bored,Excited to complete level,Yes,Yes,No,AM,2
+24,Bachelor Level,Female,3.0,3.11,18,PC,No,2,PUBG,Regular,Non Paid,4,positive,Bored,No feeling,No,Yes,No,AM,2
+26,Master's Level,Female,3.0,4.03,21,PC,No,5,CALL OF DUTY,Regular,Non Paid,4,negative,Excited,Excited to complete level,No,No,No,PM,11
+21,Bachelor Level,Female,3.68,5.0,18,PC,Yes,2,PUBG,Regular,Non Paid,3,negative,Excited,No feeling,Yes,No,No,AM,2
+23,Bachelor Level,Male,3.85,5.0,19,PC,No,2,COC,Not regular,Non Paid,4,negative,Bored,Stressed,Yes,No,No,AM,0
+27,Master's Level,Male,3.35,5.0,24,PC,No,5,PUBG,Not regular,Non Paid,3,negative,Bored,No feeling,Yes,Yes,Yes,PM,10
+24,Bachelor Level,Male,3.0,3.5,21,Mobile,Yes,3,PES,Regular,Paid,3,negative,Excited,Stressed,Yes,No,No,PM,10
+23,Bachelor Level,Female,3.0,3.93,18,PC,No,5,COC,Regular,Non Paid,2,positive,Excited,Excited to complete level,Yes,Yes,Yes,AM,2
+25,Master's Level,Male,3.0,4.8,23,PC,Yes,3,COC,Not regular,Non Paid,4,negative,Bored,Stressed,Yes,Yes,Yes,PM,10
+26,Master's Level,Male,2.2,4.29,24,Mobile,No,2,FIFA,Not regular,Non Paid,4,negative,Bored,Stressed,No,Yes,No,PM,10
+28,Master's Level,Male,3.0,3.0,22,PC,No,2,FIFA,Regular,Non Paid,2,positive,Excited,Excited to complete level,Yes,Yes,No,AM,0
+28,Master's Level,Female,4.0,5.0,21,PC,Yes,6,PUBG,Regular,Non Paid,2,positive,Bored,No feeling,Yes,Yes,No,PM,11
+22,Bachelor Level,Male,2.0,3.39,19,Mobile,No,3,IGA,Not regular,Non Paid,4,negative,Bored,No feeling,Yes,No,Yes,AM,1
+21,Bachelor Level,Male,2.0,3.5,20,Mobile,Yes,4,IGA,Regular,Paid,3,positive,Bored,Excited to complete level,Yes,No,No,AM,2
+24,Bachelor Level,Male,2.54,3.0,20,Mobile,Yes,6,FIFA,Regular,Non Paid,3,negative,Bored,Stressed,Yes,Yes,Yes,AM,1
+23,Bachelor Level,Male,3.19,3.0,21,PC,Yes,5,PUBG,Regular,Paid,4,negative,Bored,Excited to complete level,Yes,Yes,Yes,PM,11
+23,Bachelor Level,Male,3.0,3.0,18,PC,Yes,4,IGA,Not regular,Paid,4,negative,Excited,Stressed,Yes,No,No,AM,2
+20,Bachelor Level,Female,3.96,5.0,19,Mobile,No,3,IGA,Not regular,Paid,2,negative,Bored,Stressed,Yes,Yes,Yes,AM,1
+23,Bachelor Level,Female,3.0,4.1,20,Mobile,No,6,FREE FIRE,Not regular,Non Paid,3,positive,Bored,No feeling,No,No,No,AM,0
+22,Bachelor Level,Male,3.0,3.54,20,Mobile,No,4,PUBG,Not regular,Paid,4,negative,Excited,No feeling,Yes,Yes,Yes,AM,2
+24,Bachelor Level,Female,2.5,3.81,18,Mobile,Yes,5,PUBG,Regular,Paid,2,negative,Bored,Excited to complete level,No,Yes,Yes,PM,10
+18,Bachelor Level,Male,2.0,4.2,18,Mobile,No,6,CALL OF DUTY,Regular,Paid,3,negative,Bored,Excited to complete level,Yes,No,No,PM,11
+19,Bachelor Level,Male,2.0,4.0,18,PC,Yes,2,FREE FIRE,Regular,Paid,2,negative,Bored,No feeling,No,No,No,PM,11
+23,Bachelor Level,Female,2.19,3.35,21,Mobile,No,5,IGA,Regular,Paid,2,negative,Bored,No feeling,No,No,No,PM,10
+22,Bachelor Level,Female,3.0,3.51,20,Mobile,Yes,2,CALL OF DUTY,Not regular,Paid,4,positive,Bored,Excited to complete level,Yes,No,No,PM,11
+28,Master's Level,Female,3.55,5.0,22,Mobile,Yes,3,FREE FIRE,Regular,Non Paid,3,negative,Bored,Stressed,Yes,Yes,No,AM,2
+24,Bachelor Level,Female,2.56,4.13,20,PC,No,6,IGA,Regular,Paid,3,positive,Bored,No feeling,No,No,No,PM,10
+21,Bachelor Level,Male,2.0,3.82,21,PC,Yes,4,PES,Not regular,Non Paid,4,positive,Excited,No feeling,No,No,Yes,AM,0
+27,Master's Level,Male,4.0,4.72,20,PC,No,2,FREE FIRE,Not regular,Paid,4,positive,Bored,Excited to complete level,Yes,No,No,AM,0
+24,Bachelor Level,Female,3.5,4.0,21,Mobile,No,6,FREE FIRE,Not regular,Non Paid,4,negative,Bored,No feeling,No,No,Yes,PM,11
+28,Master's Level,Male,3.0,5.0,24,Mobile,Yes,5,COC,Regular,Non Paid,4,negative,Bored,Excited to complete level,Yes,No,No,PM,10
+26,Master's Level,Female,3.02,4.72,20,Mobile,No,2,COC,Regular,Non Paid,4,negative,Bored,Stressed,Yes,Yes,No,AM,2
+23,Bachelor Level,Female,4.0,4.0,21,PC,Yes,5,COC,Not regular,Paid,4,positive,Excited,Stressed,Yes,Yes,No,PM,11
+23,Bachelor Level,Female,3.25,5.0,20,PC,No,4,PUBG,Not regular,Paid,3,negative,Bored,Stressed,No,Yes,Yes,AM,2
+22,Bachelor Level,Female,2.0,3.75,19,PC,No,2,COC,Not regular,Paid,3,negative,Excited,No feeling,Yes,Yes,No,AM,1
+28,Master's Level,Male,4.0,4.46,24,Mobile,Yes,4,FIFA,Not regular,Non Paid,3,negative,Excited,Stressed,No,No,No,PM,10
+26,Master's Level,Female,3.52,5.0,21,PC,No,5,COC,Not regular,Paid,3,positive,Bored,Excited to complete level,No,No,Yes,PM,10
+19,Bachelor Level,Male,3.41,4.0,19,Mobile,No,5,FIFA,Regular,Non Paid,3,negative,Bored,Stressed,No,No,No,PM,10
+28,Master's Level,Male,3.23,4.54,22,PC,Yes,5,CALL OF DUTY,Regular,Paid,4,negative,Bored,Stressed,Yes,Yes,No,AM,0
+23,Bachelor Level,Female,2.0,4.0,19,Mobile,No,4,CALL OF DUTY,Not regular,Non Paid,3,negative,Excited,No feeling,No,Yes,Yes,AM,2
+27,Master's Level,Male,2.79,3.36,20,Mobile,Yes,2,PUBG,Not regular,Paid,2,negative,Bored,Excited to complete level,Yes,No,No,AM,0
+23,Bachelor Level,Female,3.05,3.9,18,PC,No,3,IGA,Regular,Paid,3,negative,Bored,Excited to complete level,No,No,Yes,PM,10
+21,Bachelor Level,Female,2.5,3.0,21,Mobile,Yes,6,COC,Not regular,Non Paid,3,negative,Bored,No feeling,No,Yes,No,AM,2
+20,Bachelor Level,Female,4.0,4.7,18,PC,Yes,2,FREE FIRE,Not regular,Non Paid,4,negative,Excited,No feeling,No,Yes,Yes,PM,11
+20,Bachelor Level,Female,2.0,4.02,18,PC,No,2,COC,Regular,Non Paid,2,negative,Excited,Stressed,Yes,Yes,No,PM,11
+22,Bachelor Level,Female,3.0,4.0,21,PC,Yes,6,FIFA,Not regular,Non Paid,2,negative,Bored,Excited to complete level,Yes,Yes,Yes,PM,11
+22,Bachelor Level,Male,2.09,3.0,18,Mobile,No,6,CALL OF DUTY,Regular,Non Paid,4,positive,Bored,Stressed,No,No,No,AM,0
+20,Bachelor Level,Female,3.37,4.0,19,Mobile,Yes,6,IGA,Regular,Non Paid,4,negative,Bored,No feeling,No,No,Yes,AM,2
+21,Bachelor Level,Female,2.5,4.0,20,PC,Yes,4,IGA,Not regular,Paid,3,negative,Excited,No feeling,No,Yes,Yes,AM,1
+28,Master's Level,Female,2.0,4.0,23,PC,No,4,COC,Regular,Paid,4,negative,Excited,No feeling,Yes,No,Yes,AM,2
+20,Bachelor Level,Female,3.05,4.5,19,Mobile,Yes,2,COC,Regular,Paid,2,negative,Bored,No feeling,Yes,Yes,Yes,AM,1
+23,Bachelor Level,Female,3.5,4.85,21,PC,Yes,3,CALL OF DUTY,Not regular,Paid,4,negative,Excited,Stressed,Yes,No,No,AM,2
+28,Master's Level,Female,3.4,4.55,24,Mobile,Yes,2,IGA,Regular,Paid,2,positive,Excited,Stressed,No,No,Yes,PM,10
+26,Master's Level,Male,2.0,3.23,22,Mobile,No,5,CALL OF DUTY,Not regular,Paid,3,positive,Bored,No feeling,No,No,No,PM,10
+25,Master's Level,Male,3.0,2.96,24,Mobile,Yes,6,COC,Regular,Paid,2,negative,Excited,Stressed,Yes,No,Yes,AM,2
+23,Bachelor Level,Male,3.0,3.76,18,PC,Yes,6,CALL OF DUTY,Not regular,Paid,2,negative,Excited,Excited to complete level,Yes,No,No,AM,1
+27,Master's Level,Female,3.77,5.0,22,Mobile,Yes,2,FREE FIRE,Regular,Paid,4,positive,Bored,Excited to complete level,Yes,Yes,Yes,AM,0
+24,Bachelor Level,Female,2.41,5.0,20,PC,No,5,IGA,Not regular,Paid,2,positive,Bored,Excited to complete level,Yes,No,Yes,PM,11
+22,Bachelor Level,Female,3.0,3.0,19,Mobile,Yes,2,IGA,Regular,Paid,2,negative,Excited,Excited to complete level,Yes,Yes,No,AM,0
+26,Master's Level,Male,3.0,4.15,22,Mobile,Yes,6,PES,Regular,Non Paid,4,negative,Bored,Stressed,Yes,No,No,PM,10
+20,Bachelor Level,Male,3.0,4.79,20,Mobile,No,2,PES,Regular,Non Paid,4,negative,Excited,Excited to complete level,No,Yes,No,AM,2
+18,Bachelor Level,Female,3.67,3.17,18,Mobile,Yes,6,FIFA,Not regular,Non Paid,2,negative,Bored,Excited to complete level,No,Yes,No,PM,11
+24,Bachelor Level,Male,3.0,5.0,19,Mobile,No,5,FIFA,Not regular,Paid,3,negative,Bored,No feeling,Yes,Yes,Yes,AM,2
+26,Master's Level,Female,3.0,4.0,23,Mobile,No,5,CALL OF DUTY,Regular,Paid,2,positive,Bored,Stressed,Yes,Yes,Yes,AM,1
+19,Bachelor Level,Female,4.0,4.94,19,PC,Yes,3,COC,Regular,Non Paid,2,positive,Excited,No feeling,No,Yes,No,AM,1
+22,Bachelor Level,Male,2.0,4.32,21,Mobile,Yes,3,FREE FIRE,Not regular,Paid,2,positive,Excited,Stressed,No,No,No,PM,11
+22,Bachelor Level,Male,2.9,4.2,19,PC,No,5,FREE FIRE,Not regular,Paid,4,negative,Bored,Excited to complete level,Yes,No,Yes,PM,10
+21,Bachelor Level,Female,2.88,5.0,21,PC,No,6,FIFA,Regular,Paid,3,negative,Excited,Stressed,No,Yes,Yes,PM,11
+20,Bachelor Level,Female,3.37,4.5,20,Mobile,Yes,5,PUBG,Not regular,Non Paid,4,negative,Bored,Excited to complete level,No,No,No,AM,1
+21,Bachelor Level,Female,3.77,4.2,20,Mobile,No,5,IGA,Regular,Non Paid,2,negative,Excited,Stressed,Yes,Yes,No,AM,0
+24,Bachelor Level,Male,2.24,4.91,21,Mobile,Yes,3,FIFA,Not regular,Paid,4,negative,Bored,No feeling,No,Yes,No,AM,1
+21,Bachelor Level,Male,3.77,5.0,18,PC,No,2,IGA,Not regular,Paid,2,negative,Excited,Stressed,Yes,Yes,Yes,PM,10
+24,Bachelor Level,Male,3.0,4.0,18,Mobile,No,4,PUBG,Not regular,Non Paid,2,negative,Excited,No feeling,Yes,Yes,Yes,PM,10
+27,Master's Level,Female,2.0,3.59,22,PC,No,4,COC,Regular,Non Paid,2,negative,Bored,No feeling,Yes,No,No,PM,10
+21,Bachelor Level,Female,4.0,5.0,19,PC,Yes,6,FREE FIRE,Not regular,Paid,3,negative,Bored,Stressed,Yes,Yes,No,AM,0
+24,Bachelor Level,Female,4.0,5.0,21,PC,Yes,6,IGA,Not regular,Non Paid,4,negative,Excited,Stressed,Yes,Yes,No,PM,10
+18,Bachelor Level,Female,3.21,4.0,18,Mobile,No,5,CALL OF DUTY,Not regular,Non Paid,3,negative,Excited,Excited to complete level,No,No,No,AM,1
+21,Bachelor Level,Male,3.62,4.78,18,PC,No,2,PUBG,Not regular,Non Paid,2,negative,Bored,No feeling,Yes,No,No,AM,0
+26,Master's Level,Female,3.46,4.7,24,PC,No,5,PUBG,Not regular,Non Paid,3,negative,Bored,Stressed,Yes,No,No,AM,2
+19,Bachelor Level,Male,3.0,4.48,19,Mobile,No,3,FIFA,Not regular,Paid,3,positive,Bored,Excited to complete level,No,No,Yes,PM,11
+21,Bachelor Level,Female,3.14,5.0,19,PC,No,2,IGA,Regular,Paid,2,negative,Excited,Excited to complete level,Yes,No,Yes,AM,2
+26,Master's Level,Male,3.0,5.0,24,PC,Yes,4,FREE FIRE,Regular,Non Paid,4,negative,Excited,Excited to complete level,Yes,Yes,No,PM,11
+22,Bachelor Level,Male,3.0,4.54,18,Mobile,No,6,IGA,Not regular,Non Paid,2,positive,Bored,Excited to complete level,Yes,Yes,No,PM,10
+21,Bachelor Level,Male,4.0,4.14,19,Mobile,Yes,6,FIFA,Not regular,Paid,3,negative,Excited,Stressed,No,Yes,No,AM,0
+24,Bachelor Level,Female,2.23,3.9,18,PC,Yes,4,CALL OF DUTY,Regular,Non Paid,4,positive,Excited,Stressed,No,No,No,PM,10
+27,Master's Level,Female,2.09,4.0,20,PC,Yes,6,PUBG,Regular,Non Paid,2,negative,Bored,Stressed,No,Yes,Yes,PM,10
+21,Bachelor Level,Female,2.0,5.0,20,PC,Yes,6,PUBG,Regular,Paid,4,positive,Bored,Stressed,Yes,No,Yes,PM,11
+25,Master's Level,Female,3.99,3.86,23,Mobile,Yes,4,FIFA,Not regular,Paid,3,negative,Bored,No feeling,Yes,No,No,PM,10
+28,Master's Level,Male,2.89,4.48,20,Mobile,Yes,5,PES,Not regular,Non Paid,4,negative,Bored,No feeling,No,Yes,No,AM,2
+22,Bachelor Level,Female,3.0,4.0,18,Mobile,No,4,CALL OF DUTY,Regular,Paid,2,negative,Bored,Excited to complete level,Yes,No,No,AM,2
+24,Bachelor Level,Female,3.05,4.08,20,PC,Yes,6,PES,Regular,Paid,4,negative,Bored,Stressed,Yes,Yes,No,AM,1
+27,Master's Level,Female,2.0,4.82,23,PC,No,2,FREE FIRE,Not regular,Paid,2,negative,Excited,Stressed,Yes,Yes,Yes,AM,2
+21,Bachelor Level,Female,3.5,5.0,21,PC,Yes,4,CALL OF DUTY,Not regular,Non Paid,3,negative,Bored,Excited to complete level,Yes,Yes,No,AM,2
+22,Bachelor Level,Male,3.0,4.0,21,Mobile,No,2,PES,Not regular,Paid,2,negative,Excited,No feeling,No,No,No,AM,0
+24,Bachelor Level,Female,4.0,4.75,18,PC,No,3,PUBG,Not regular,Paid,4,negative,Bored,No feeling,No,Yes,Yes,AM,0
+23,Bachelor Level,Male,3.0,4.08,19,Mobile,No,2,COC,Regular,Paid,4,negative,Excited,No feeling,No,Yes,No,PM,11
+27,Master's Level,Female,3.5,4.0,21,PC,No,3,IGA,Regular,Non Paid,2,negative,Bored,Stressed,Yes,No,Yes,AM,2
+25,Master's Level,Male,2.04,3.0,22,Mobile,Yes,5,CALL OF DUTY,Not regular,Paid,4,negative,Excited,Excited to complete level,Yes,No,No,AM,0
+25,Master's Level,Male,3.0,3.0,23,Mobile,No,6,IGA,Not regular,Non Paid,3,negative,Bored,Excited to complete level,Yes,Yes,No,AM,1
+18,Bachelor Level,Male,3.52,5.0,18,PC,Yes,2,PES,Regular,Non Paid,2,negative,Excited,Excited to complete level,Yes,Yes,No,AM,0
+19,Bachelor Level,Female,3.66,4.0,19,PC,Yes,6,CALL OF DUTY,Not regular,Non Paid,3,negative,Excited,No feeling,No,Yes,Yes,PM,11
+28,Master's Level,Female,3.03,4.0,24,Mobile,No,4,CALL OF DUTY,Not regular,Non Paid,4,negative,Bored,Stressed,Yes,No,Yes,AM,1
+23,Bachelor Level,Male,2.56,3.0,18,Mobile,No,2,PES,Regular,Paid,3,negative,Bored,Stressed,No,No,No,AM,1
+27,Master's Level,Female,3.39,4.35,22,Mobile,No,4,COC,Regular,Paid,4,positive,Excited,Excited to complete level,No,Yes,Yes,PM,11
+21,Bachelor Level,Male,3.05,4.0,20,PC,No,2,IGA,Regular,Paid,2,negative,Excited,Stressed,Yes,Yes,Yes,AM,1
+23,Bachelor Level,Female,3.0,5.0,20,PC,Yes,5,FREE FIRE,Regular,Non Paid,2,negative,Excited,No feeling,No,Yes,Yes,AM,0
+28,Master's Level,Female,2.85,4.0,24,PC,Yes,4,IGA,Not regular,Paid,4,negative,Excited,Excited to complete level,No,Yes,No,AM,0
+20,Bachelor Level,Male,3.15,3.0,18,PC,No,4,IGA,Regular,Non Paid,4,negative,Excited,Excited to complete level,Yes,No,No,AM,2
+24,Bachelor Level,Female,2.36,3.65,21,Mobile,No,2,FREE FIRE,Not regular,Non Paid,2,negative,Excited,Excited to complete level,No,Yes,Yes,AM,1
+23,Bachelor Level,Male,3.5,4.75,21,PC,Yes,2,PES,Regular,Non Paid,3,positive,Bored,Excited to complete level,Yes,Yes,Yes,AM,1
+21,Bachelor Level,Male,4.0,4.5,18,PC,No,4,PES,Regular,Non Paid,4,positive,Excited,Stressed,No,No,No,AM,1
+20,Bachelor Level,Female,2.38,4.9,19,PC,No,5,FIFA,Regular,Paid,2,negative,Excited,Stressed,No,No,Yes,AM,1
+28,Master's Level,Female,2.18,5.0,21,PC,No,2,FREE FIRE,Not regular,Non Paid,3,negative,Excited,Stressed,No,Yes,Yes,AM,1
+27,Master's Level,Female,3.13,5.0,20,PC,Yes,2,PES,Regular,Non Paid,4,negative,Bored,Excited to complete level,No,No,No,PM,11
+27,Master's Level,Male,3.56,5.0,22,Mobile,No,4,FREE FIRE,Regular,Non Paid,3,negative,Excited,Excited to complete level,Yes,No,No,AM,2
+19,Bachelor Level,Female,4.0,5.0,18,Mobile,No,3,FREE FIRE,Not regular,Non Paid,3,negative,Bored,No feeling,No,No,Yes,PM,10
+22,Bachelor Level,Female,3.8,4.5,18,Mobile,Yes,5,FREE FIRE,Regular,Non Paid,2,negative,Bored,No feeling,No,Yes,No,PM,11
+19,Bachelor Level,Male,3.87,4.1,19,Mobile,Yes,6,PES,Regular,Paid,3,negative,Bored,Excited to complete level,Yes,No,No,PM,10
+24,Bachelor Level,Female,3.8,4.0,19,PC,Yes,6,PUBG,Regular,Non Paid,2,negative,Bored,Excited to complete level,No,Yes,Yes,AM,0
+19,Bachelor Level,Male,4.0,5.0,18,PC,Yes,4,PUBG,Regular,Paid,4,negative,Bored,Excited to complete level,No,Yes,No,PM,11
+27,Master's Level,Male,4.0,5.0,24,Mobile,No,4,PES,Not regular,Non Paid,4,negative,Excited,No feeling,No,No,Yes,PM,11
+26,Master's Level,Female,3.96,4.16,22,PC,No,2,IGA,Not regular,Paid,4,negative,Excited,Stressed,Yes,No,No,AM,1
+26,Master's Level,Female,4.0,5.0,21,Mobile,No,3,CALL OF DUTY,Regular,Paid,2,negative,Bored,No feeling,No,No,No,PM,10
+27,Master's Level,Male,3.12,4.0,21,Mobile,No,5,COC,Regular,Paid,2,positive,Bored,No feeling,No,Yes,No,AM,1
+19,Bachelor Level,Female,3.19,4.5,19,Mobile,Yes,5,FIFA,Regular,Non Paid,3,negative,Bored,No feeling,No,No,Yes,PM,11
+22,Bachelor Level,Female,2.0,3.86,21,PC,No,2,PUBG,Not regular,Non Paid,3,positive,Bored,Stressed,Yes,Yes,Yes,AM,0
+20,Bachelor Level,Female,2.69,4.0,18,Mobile,Yes,2,FIFA,Not regular,Paid,4,negative,Excited,No feeling,Yes,Yes,Yes,PM,10
+27,Master's Level,Male,2.33,4.0,20,Mobile,Yes,5,PES,Regular,Non Paid,4,positive,Excited,No feeling,No,No,Yes,AM,1
+23,Bachelor Level,Female,2.6,5.0,20,Mobile,Yes,6,COC,Not regular,Paid,3,negative,Excited,No feeling,No,No,Yes,AM,1
+24,Bachelor Level,Female,2.5,3.6,20,Mobile,Yes,3,IGA,Regular,Non Paid,2,positive,Bored,Excited to complete level,Yes,No,No,PM,10
+23,Bachelor Level,Male,3.0,3.5,19,Mobile,Yes,6,FREE FIRE,Not regular,Paid,3,negative,Bored,No feeling,Yes,No,Yes,PM,11
+23,Bachelor Level,Male,3.02,4.5,18,PC,No,2,COC,Regular,Non Paid,4,negative,Excited,No feeling,Yes,No,Yes,AM,2
+21,Bachelor Level,Female,3.02,3.95,21,Mobile,Yes,4,PES,Not regular,Non Paid,4,negative,Excited,Stressed,Yes,Yes,No,AM,0
+27,Master's Level,Male,3.0,4.45,21,PC,No,3,IGA,Regular,Non Paid,4,positive,Bored,Excited to complete level,Yes,Yes,Yes,PM,10
+20,Bachelor Level,Male,2.5,5.0,19,PC,Yes,3,PUBG,Not regular,Paid,2,negative,Bored,Stressed,No,Yes,Yes,AM,1
+19,Bachelor Level,Male,3.0,5.0,18,PC,No,6,FIFA,Not regular,Non Paid,4,negative,Excited,Excited to complete level,No,No,No,AM,2
+19,Bachelor Level,Male,3.44,4.0,18,Mobile,No,6,FIFA,Not regular,Paid,4,positive,Excited,No feeling,No,Yes,Yes,PM,10
+27,Master's Level,Male,3.98,5.0,22,PC,Yes,4,IGA,Not regular,Paid,2,negative,Excited,No feeling,No,No,No,PM,11
+24,Bachelor Level,Female,2.0,4.04,21,PC,Yes,3,PES,Not regular,Paid,3,negative,Bored,Stressed,Yes,No,Yes,AM,2
+21,Bachelor Level,Female,4.0,5.0,20,PC,No,2,CALL OF DUTY,Regular,Paid,4,positive,Bored,No feeling,No,Yes,Yes,PM,11
+25,Master's Level,Male,3.0,5.0,21,PC,Yes,5,COC,Regular,Non Paid,2,negative,Bored,Stressed,Yes,No,No,PM,11
+20,Bachelor Level,Female,3.84,5.0,18,Mobile,Yes,2,FIFA,Not regular,Non Paid,4,negative,Bored,Excited to complete level,No,Yes,Yes,AM,2
+28,Master's Level,Female,4.0,4.16,21,PC,Yes,2,COC,Not regular,Non Paid,4,negative,Bored,No feeling,No,No,No,AM,0
+24,Bachelor Level,Female,3.41,5.0,19,PC,No,3,COC,Not regular,Non Paid,4,positive,Bored,No feeling,Yes,Yes,Yes,AM,0
+21,Bachelor Level,Male,3.48,3.8,18,Mobile,No,6,COC,Not regular,Non Paid,2,negative,Bored,Excited to complete level,Yes,Yes,No,AM,2
+21,Bachelor Level,Male,3.4,4.0,21,Mobile,Yes,3,CALL OF DUTY,Not regular,Non Paid,2,negative,Excited,No feeling,No,Yes,No,AM,2
+19,Bachelor Level,Male,2.86,3.5,18,PC,No,3,IGA,Regular,Non Paid,4,negative,Bored,Stressed,Yes,No,Yes,AM,1
+23,Bachelor Level,Male,3.0,4.0,18,PC,Yes,5,PES,Not regular,Non Paid,2,negative,Excited,Stressed,No,Yes,No,PM,11
+21,Bachelor Level,Female,3.02,5.0,19,PC,Yes,5,CALL OF DUTY,Regular,Non Paid,2,positive,Bored,Stressed,Yes,Yes,No,AM,1
+22,Bachelor Level,Male,2.8,4.0,19,PC,No,6,CALL OF DUTY,Not regular,Paid,3,negative,Excited,Stressed,No,Yes,Yes,PM,10
+24,Bachelor Level,Female,3.98,3.0,20,Mobile,No,6,CALL OF DUTY,Not regular,Paid,4,negative,Bored,Stressed,No,Yes,Yes,PM,11
+22,Bachelor Level,Female,2.79,4.42,19,PC,Yes,3,FIFA,Not regular,Paid,4,negative,Bored,Excited to complete level,No,No,Yes,PM,10
+24,Bachelor Level,Male,2.97,3.98,18,PC,No,4,COC,Regular,Paid,4,negative,Bored,Excited to complete level,Yes,Yes,No,AM,2
+21,Bachelor Level,Female,2.68,4.08,18,PC,Yes,2,PUBG,Regular,Non Paid,3,negative,Excited,No feeling,Yes,No,No,AM,2
+27,Master's Level,Male,3.35,2.16,24,PC,No,5,PUBG,Not regular,Non Paid,3,negative,Bored,No feeling,Yes,Yes,Yes,PM,10
+24,Bachelor Level,Male,3.0,2.0,21,Mobile,Yes,3,PES,Regular,Paid,3,negative,Excited,Stressed,Yes,No,No,PM,10
+21,Bachelor Level,Male,2.6,3.19,20,Mobile,Yes,4,IGA,Regular,Paid,3,positive,Bored,Excited to complete level,Yes,No,No,AM,2
+20,Bachelor Level,Female,3.96,4.03,19,Mobile,No,3,IGA,Not regular,Paid,2,negative,Bored,Stressed,Yes,Yes,Yes,AM,1
+23,Bachelor Level,Female,2.6,3.03,20,Mobile,No,6,FREE FIRE,Not regular,Non Paid,3,positive,Bored,No feeling,No,No,No,AM,0
+24,Bachelor Level,Female,3.0,3.81,18,Mobile,Yes,5,PUBG,Regular,Paid,2,negative,Bored,Excited to complete level,No,Yes,Yes,PM,10
+18,Bachelor Level,Male,2.5,4.0,18,Mobile,No,6,CALL OF DUTY,Regular,Paid,3,negative,Bored,Excited to complete level,Yes,No,No,PM,11
+19,Bachelor Level,Male,3.01,4.0,18,PC,Yes,2,FREE FIRE,Regular,Paid,2,negative,Bored,No feeling,No,No,No,PM,11
+22,Bachelor Level,Female,3.0,3.65,20,Mobile,Yes,2,CALL OF DUTY,Not regular,Paid,4,positive,Bored,Excited to complete level,Yes,No,No,PM,11
+26,Master's Level,Female,3.51,4.72,20,Mobile,No,2,COC,Regular,Non Paid,4,negative,Bored,Stressed,Yes,Yes,No,AM,2
+23,Bachelor Level,Female,3.0,5.0,20,PC,No,4,PUBG,Not regular,Paid,3,negative,Bored,Stressed,No,Yes,Yes,AM,2
+22,Bachelor Level,Female,4.0,2.74,19,PC,No,2,COC,Not regular,Paid,3,negative,Excited,No feeling,Yes,Yes,No,AM,1
+28,Master's Level,Male,2.6,4.46,24,Mobile,Yes,4,FIFA,Not regular,Non Paid,3,negative,Excited,Stressed,No,No,No,PM,10
+19,Bachelor Level,Male,3.15,4.0,19,Mobile,No,5,FIFA,Regular,Non Paid,3,negative,Bored,Stressed,No,No,No,PM,10
+23,Bachelor Level,Female,3.2,4.9,18,PC,No,3,IGA,Regular,Paid,3,negative,Bored,Excited to complete level,No,No,Yes,PM,10
+21,Bachelor Level,Female,3.45,5.0,21,Mobile,Yes,6,COC,Not regular,Non Paid,3,negative,Bored,No feeling,No,Yes,No,AM,2
+26,Master's Level,Male,3.0,5.0,23,PC,Yes,3,FREE FIRE,Regular,Non Paid,3,positive,Excited,No feeling,Yes,Yes,Yes,AM,1
+20,Bachelor Level,Female,3.37,4.5,19,Mobile,Yes,6,IGA,Regular,Non Paid,4,negative,Bored,No feeling,No,No,Yes,AM,2
+21,Bachelor Level,Female,3.0,5.0,20,PC,Yes,4,IGA,Not regular,Paid,3,negative,Excited,No feeling,No,Yes,Yes,AM,1
+20,Bachelor Level,Female,3.04,4.8,19,Mobile,Yes,2,COC,Regular,Paid,2,negative,Bored,No feeling,Yes,Yes,Yes,AM,1
+23,Bachelor Level,Female,3.1,4.16,21,PC,Yes,3,CALL OF DUTY,Not regular,Paid,4,negative,Excited,Stressed,Yes,No,No,AM,2
+28,Master's Level,Female,2.5,3.9,24,Mobile,Yes,2,IGA,Regular,Paid,2,positive,Excited,Stressed,No,No,Yes,PM,10
+25,Master's Level,Male,4.0,2.96,24,Mobile,Yes,6,COC,Regular,Paid,2,negative,Excited,Stressed,Yes,No,Yes,AM,2
+23,Bachelor Level,Male,2.65,3.76,18,PC,Yes,6,CALL OF DUTY,Not regular,Paid,2,negative,Excited,Excited to complete level,Yes,No,No,AM,1
+24,Bachelor Level,Female,3.01,4.0,19,PC,Yes,6,PUBG,Regular,Non Paid,2,negative,Bored,Excited to complete level,No,Yes,Yes,AM,0
+19,Bachelor Level,Male,2.5,3.9,18,PC,Yes,4,PUBG,Regular,Paid,4,negative,Bored,Excited to complete level,No,Yes,No,PM,11
+27,Master's Level,Male,3.0,5.0,24,Mobile,No,4,PES,Not regular,Non Paid,4,negative,Excited,No feeling,No,No,Yes,PM,11
+20,Bachelor Level,Male,3.0,4.23,20,Mobile,No,2,PES,Regular,Non Paid,4,negative,Excited,Excited to complete level,No,Yes,No,AM,2
+24,Bachelor Level,Female,3.0,4.04,20,Mobile,No,5,CALL OF DUTY,Not regular,Paid,3,negative,Excited,Excited to complete level,Yes,Yes,No,PM,10
+24,Bachelor Level,Male,3.0,4.25,19,Mobile,No,5,FIFA,Not regular,Paid,3,negative,Bored,No feeling,Yes,Yes,Yes,AM,2
+19,Bachelor Level,Female,3.0,4.2,19,PC,Yes,3,COC,Regular,Non Paid,2,positive,Excited,No feeling,No,Yes,No,AM,1
+22,Bachelor Level,Male,2.0,4.0,21,Mobile,Yes,3,FREE FIRE,Not regular,Paid,2,positive,Excited,Stressed,No,No,No,PM,11
+22,Bachelor Level,Male,2.9,4.5,19,PC,No,5,FREE FIRE,Not regular,Paid,4,negative,Bored,Excited to complete level,Yes,No,Yes,PM,10
+26,Master's Level,Female,3.21,3.0,21,Mobile,No,3,CALL OF DUTY,Regular,Paid,2,negative,Bored,No feeling,No,No,No,PM,10
+20,Bachelor Level,Female,3.37,2.0,20,Mobile,Yes,5,PUBG,Not regular,Non Paid,4,negative,Bored,Excited to complete level,No,No,No,AM,1
+21,Bachelor Level,Female,3.77,4.21,20,Mobile,No,5,IGA,Regular,Non Paid,2,negative,Excited,Stressed,Yes,Yes,No,AM,0
+19,Bachelor Level,Female,3.19,5.0,19,Mobile,Yes,5,FIFA,Regular,Non Paid,3,negative,Bored,No feeling,No,No,Yes,PM,11
+22,Bachelor Level,Female,4.0,5.0,21,PC,No,2,PUBG,Not regular,Non Paid,3,positive,Bored,Stressed,Yes,Yes,Yes,AM,0
+21,Bachelor Level,Female,2.3,3.0,19,PC,Yes,6,FREE FIRE,Not regular,Paid,3,negative,Bored,Stressed,Yes,Yes,No,AM,0
+24,Bachelor Level,Female,3.0,3.0,21,PC,Yes,6,IGA,Not regular,Non Paid,4,negative,Excited,Stressed,Yes,Yes,No,PM,10
+20,Bachelor Level,Female,3.5,4.0,18,Mobile,Yes,2,FIFA,Not regular,Paid,4,negative,Excited,No feeling,Yes,Yes,Yes,PM,10
+27,Master's Level,Male,3.33,5.0,20,Mobile,Yes,5,PES,Regular,Non Paid,4,positive,Excited,No feeling,No,No,Yes,AM,1
+26,Master's Level,Female,3.51,4.7,24,PC,No,5,PUBG,Not regular,Non Paid,3,negative,Bored,Stressed,Yes,No,No,AM,2
+23,Bachelor Level,Female,3.0,5.0,20,Mobile,Yes,6,COC,Not regular,Paid,3,negative,Excited,No feeling,No,No,Yes,AM,1
+24,Bachelor Level,Female,3.0,4.0,20,Mobile,Yes,3,IGA,Regular,Non Paid,2,positive,Bored,Excited to complete level,Yes,No,No,PM,10
+19,Bachelor Level,Male,4.0,3.38,19,Mobile,No,3,FIFA,Not regular,Paid,3,positive,Bored,Excited to complete level,No,No,Yes,PM,11
+23,Bachelor Level,Male,4.0,5.0,19,Mobile,Yes,6,FREE FIRE,Not regular,Paid,3,negative,Bored,No feeling,Yes,No,Yes,PM,11
+21,Bachelor Level,Female,4.0,4.5,21,Mobile,Yes,4,PES,Not regular,Non Paid,4,negative,Excited,Stressed,Yes,Yes,No,AM,0
+21,Bachelor Level,Female,3.16,5.0,19,PC,No,2,IGA,Regular,Paid,2,negative,Excited,Excited to complete level,Yes,No,Yes,AM,2
+21,Bachelor Level,Male,3.0,4.14,19,Mobile,Yes,6,FIFA,Not regular,Paid,3,negative,Excited,Stressed,No,Yes,No,AM,0
+20,Bachelor Level,Male,3.0,5.0,19,PC,Yes,3,PUBG,Not regular,Paid,2,negative,Bored,Stressed,No,Yes,Yes,AM,1
+24,Bachelor Level,Female,2.23,4.0,18,PC,Yes,4,CALL OF DUTY,Regular,Non Paid,4,positive,Excited,Stressed,No,No,No,PM,10
+27,Master's Level,Female,2.09,4.15,20,PC,Yes,6,PUBG,Regular,Non Paid,2,negative,Bored,Stressed,No,Yes,Yes,PM,10
+19,Bachelor Level,Male,3.0,3.47,18,PC,No,6,FIFA,Not regular,Non Paid,4,negative,Excited,Excited to complete level,No,No,No,AM,2
+28,Master's Level,Male,3.35,4.36,21,PC,No,2,FIFA,Not regular,Paid,2,negative,Excited,Stressed,Yes,No,No,AM,0
+25,Master's Level,Female,3.99,5.0,23,Mobile,Yes,4,FIFA,Not regular,Paid,3,negative,Bored,No feeling,Yes,No,No,PM,10
+19,Bachelor Level,Male,3.44,2.8,18,Mobile,No,6,FIFA,Not regular,Paid,4,positive,Excited,No feeling,No,Yes,Yes,PM,10
+22,Bachelor Level,Female,3.0,3.5,18,Mobile,No,4,CALL OF DUTY,Regular,Paid,2,negative,Bored,Excited to complete level,Yes,No,No,AM,2
+24,Bachelor Level,Female,3.05,4.5,20,PC,Yes,6,PES,Regular,Paid,4,negative,Bored,Stressed,Yes,Yes,No,AM,1
+27,Master's Level,Female,3.0,4.82,23,PC,No,2,FREE FIRE,Not regular,Paid,2,negative,Excited,Stressed,Yes,Yes,Yes,AM,2
+24,Bachelor Level,Female,2.0,4.0,21,PC,Yes,3,PES,Not regular,Paid,3,negative,Bored,Stressed,Yes,No,Yes,AM,2
+21,Bachelor Level,Female,3.64,5.0,20,PC,No,2,CALL OF DUTY,Regular,Paid,4,positive,Bored,No feeling,No,Yes,Yes,PM,11
+25,Master's Level,Male,3.0,2.0,21,PC,Yes,5,COC,Regular,Non Paid,2,negative,Bored,Stressed,Yes,No,No,PM,11
+24,Bachelor Level,Female,3.0,4.0,18,PC,No,3,PUBG,Not regular,Paid,4,negative,Bored,No feeling,No,Yes,Yes,AM,0
+28,Master's Level,Male,3.63,5.0,20,Mobile,No,2,COC,Regular,Non Paid,4,negative,Bored,Stressed,No,No,No,PM,11
+27,Master's Level,Female,3.21,4.0,21,PC,No,3,IGA,Regular,Non Paid,2,negative,Bored,Stressed,Yes,No,Yes,AM,2
+20,Bachelor Level,Female,3.5,5.0,18,Mobile,Yes,2,FIFA,Not regular,Non Paid,4,negative,Bored,Excited to complete level,No,Yes,Yes,AM,2
+21,Bachelor Level,Male,3.45,3.8,18,Mobile,No,6,COC,Not regular,Non Paid,2,negative,Bored,Excited to complete level,Yes,Yes,No,AM,2
+27,Master's Level,Female,3.39,2.35,22,Mobile,No,4,COC,Regular,Paid,4,positive,Excited,Excited to complete level,No,Yes,Yes,PM,11
+21,Bachelor Level,Male,3.51,4.0,20,PC,No,2,IGA,Regular,Paid,2,negative,Excited,Stressed,Yes,Yes,Yes,AM,1
+28,Master's Level,Female,2.0,3.0,24,PC,Yes,4,IGA,Not regular,Paid,4,negative,Excited,Excited to complete level,No,Yes,No,AM,0
+20,Bachelor Level,Female,2.5,3.01,20,PC,No,3,FIFA,Not regular,Paid,2,negative,Excited,Stressed,No,Yes,No,PM,10
+20,Bachelor Level,Male,3.0,4.0,18,PC,No,4,IGA,Regular,Non Paid,4,negative,Excited,Excited to complete level,Yes,No,No,AM,2
+26,Master's Level,Male,3.0,4.02,24,Mobile,Yes,5,CALL OF DUTY,Regular,Non Paid,2,positive,Excited,No feeling,No,Yes,Yes,PM,11
+23,Bachelor Level,Male,2.5,2.23,21,PC,Yes,2,PES,Regular,Non Paid,3,positive,Bored,Excited to complete level,Yes,Yes,Yes,AM,1
+21,Bachelor Level,Male,3.0,4.0,21,Mobile,Yes,3,CALL OF DUTY,Not regular,Non Paid,2,negative,Excited,No feeling,No,Yes,No,AM,2
+21,Bachelor Level,Male,4.0,5.0,18,PC,No,4,PES,Regular,Non Paid,4,positive,Excited,Stressed,No,No,No,AM,1
+28,Master's Level,Male,3.8,4.0,23,Mobile,Yes,6,FREE FIRE,Regular,Non Paid,2,positive,Excited,Excited to complete level,No,Yes,Yes,AM,1
+20,Bachelor Level,Female,2.38,4.0,19,PC,No,5,FIFA,Regular,Paid,2,negative,Excited,Stressed,No,No,Yes,AM,1
+19,Bachelor Level,Male,2.86,4.5,18,PC,No,3,IGA,Regular,Non Paid,4,negative,Bored,Stressed,Yes,No,Yes,AM,1
+24,Bachelor Level,Female,2.87,4.0,21,Mobile,Yes,2,PUBG,Regular,Paid,4,negative,Excited,No feeling,Yes,Yes,No,AM,0
+23,Bachelor Level,Male,3.75,5.0,18,PC,Yes,5,PES,Not regular,Non Paid,2,negative,Excited,Stressed,No,Yes,No,PM,11
+21,Bachelor Level,Female,3.02,4.0,19,PC,Yes,5,CALL OF DUTY,Regular,Non Paid,2,positive,Bored,Stressed,Yes,Yes,No,AM,1
+27,Master's Level,Male,3.65,3.0,22,Mobile,No,4,FREE FIRE,Regular,Non Paid,3,negative,Excited,Excited to complete level,Yes,No,No,AM,2
+19,Bachelor Level,Female,2.5,3.0,18,Mobile,No,3,FREE FIRE,Not regular,Non Paid,3,negative,Bored,No feeling,No,No,Yes,PM,10
+24,Bachelor Level,Male,2.0,3.55,20,PC,No,4,FREE FIRE,Regular,Non Paid,2,positive,Excited,No feeling,No,No,No,PM,11
+22,Bachelor Level,Male,3.0,4.0,19,PC,No,6,CALL OF DUTY,Not regular,Paid,3,negative,Excited,Stressed,No,Yes,Yes,PM,10
+22,Bachelor Level,Female,3.94,5.0,18,Mobile,Yes,5,FREE FIRE,Regular,Non Paid,2,negative,Bored,No feeling,No,Yes,No,PM,11
+21,Bachelor Level,Male,3.0,4.0,21,Mobile,No,6,COC,Regular,Paid,3,negative,Bored,Stressed,No,No,No,AM,1
+22,Bachelor Level,Female,2.79,4.23,19,PC,Yes,3,FIFA,Not regular,Paid,4,negative,Bored,Excited to complete level,No,No,Yes,PM,10
+24,Bachelor Level,Male,3.0,4.0,18,PC,No,4,COC,Regular,Paid,4,negative,Bored,Excited to complete level,Yes,Yes,No,AM,2
+24,Bachelor Level,Female,3.02,3.11,18,PC,No,2,PUBG,Regular,Non Paid,4,positive,Bored,No feeling,No,Yes,No,AM,2
+21,Bachelor Level,Female,2.0,4.07,18,PC,Yes,2,PUBG,Regular,Non Paid,3,negative,Excited,No feeling,Yes,No,No,AM,2
+27,Master's Level,Male,3.35,4.0,24,PC,No,5,PUBG,Not regular,Non Paid,3,negative,Bored,No feeling,Yes,Yes,Yes,PM,10
+24,Bachelor Level,Male,3.0,4.0,21,Mobile,Yes,3,PES,Regular,Paid,3,negative,Excited,Stressed,Yes,No,No,PM,10
+23,Bachelor Level,Female,3.0,4.95,18,PC,No,5,COC,Regular,Non Paid,2,positive,Excited,Excited to complete level,Yes,Yes,Yes,AM,2
+28,Master's Level,Female,3.0,4.0,21,PC,Yes,6,PUBG,Regular,Non Paid,2,positive,Bored,No feeling,Yes,Yes,No,PM,11
+21,Bachelor Level,Male,3.1,4.19,20,Mobile,Yes,4,IGA,Regular,Paid,3,positive,Bored,Excited to complete level,Yes,No,No,AM,2
+23,Bachelor Level,Female,4.0,5.0,20,Mobile,No,6,FREE FIRE,Not regular,Non Paid,3,positive,Bored,No feeling,No,No,No,AM,0
+22,Bachelor Level,Male,4.0,5.0,20,Mobile,No,4,PUBG,Not regular,Paid,4,negative,Excited,No feeling,Yes,Yes,Yes,AM,2
+24,Bachelor Level,Female,4.0,5.0,18,Mobile,Yes,5,PUBG,Regular,Paid,2,negative,Bored,Excited to complete level,No,Yes,Yes,PM,10
+18,Bachelor Level,Male,2.0,4.0,18,Mobile,No,6,CALL OF DUTY,Regular,Paid,3,negative,Bored,Excited to complete level,Yes,No,No,PM,11
+27,Master's Level,Male,4.0,5.0,20,PC,No,2,FREE FIRE,Not regular,Paid,4,positive,Bored,Excited to complete level,Yes,No,No,AM,0
+26,Master's Level,Female,3.52,4.72,20,Mobile,No,2,COC,Regular,Non Paid,4,negative,Bored,Stressed,Yes,Yes,No,AM,2
+23,Bachelor Level,Female,3.0,4.0,21,PC,Yes,5,COC,Not regular,Paid,4,positive,Excited,Stressed,Yes,Yes,No,PM,11
+23,Bachelor Level,Female,3.24,5.0,20,PC,No,4,PUBG,Not regular,Paid,3,negative,Bored,Stressed,No,Yes,Yes,AM,2
+22,Bachelor Level,Female,3.0,3.74,19,PC,No,2,COC,Not regular,Paid,3,negative,Excited,No feeling,Yes,Yes,No,AM,1
+28,Master's Level,Male,3.5,4.46,24,Mobile,Yes,4,FIFA,Not regular,Non Paid,3,negative,Excited,Stressed,No,No,No,PM,10
+19,Bachelor Level,Male,3.01,4.0,19,Mobile,No,5,FIFA,Regular,Non Paid,3,negative,Bored,Stressed,No,No,No,PM,10
+28,Master's Level,Male,2.98,4.54,22,PC,Yes,5,CALL OF DUTY,Regular,Paid,4,negative,Bored,Stressed,Yes,Yes,No,AM,0
+23,Bachelor Level,Female,3.0,4.5,19,Mobile,No,4,CALL OF DUTY,Not regular,Non Paid,3,negative,Excited,No feeling,No,Yes,Yes,AM,2
+23,Bachelor Level,Female,2.8,3.98,18,PC,No,3,IGA,Regular,Paid,3,negative,Bored,Excited to complete level,No,No,Yes,PM,10
+21,Bachelor Level,Female,2.7,4.0,21,Mobile,Yes,6,COC,Not regular,Non Paid,3,negative,Bored,No feeling,No,Yes,No,AM,2
+26,Master's Level,Male,2.0,3.0,23,PC,Yes,3,FREE FIRE,Regular,Non Paid,3,positive,Excited,No feeling,Yes,Yes,Yes,AM,1
+20,Bachelor Level,Female,3.0,4.7,18,PC,Yes,2,FREE FIRE,Not regular,Non Paid,4,negative,Excited,No feeling,No,Yes,Yes,PM,11
+20,Bachelor Level,Female,3.0,4.0,19,Mobile,Yes,6,IGA,Regular,Non Paid,4,negative,Bored,No feeling,No,No,Yes,AM,2
+21,Bachelor Level,Female,4.0,5.0,20,PC,Yes,4,IGA,Not regular,Paid,3,negative,Excited,No feeling,No,Yes,Yes,AM,1
+20,Bachelor Level,Female,3.0,4.0,19,Mobile,Yes,2,COC,Regular,Paid,2,negative,Bored,No feeling,Yes,Yes,Yes,AM,1
+23,Bachelor Level,Female,3.0,4.16,21,PC,Yes,3,CALL OF DUTY,Not regular,Paid,4,negative,Excited,Stressed,Yes,No,No,AM,2
+26,Master's Level,Male,3.0,3.23,22,Mobile,No,5,CALL OF DUTY,Not regular,Paid,3,positive,Bored,No feeling,No,No,No,PM,10
+25,Master's Level,Male,3.0,3.94,24,Mobile,Yes,6,COC,Regular,Paid,2,negative,Excited,Stressed,Yes,No,Yes,AM,2
+23,Bachelor Level,Male,2.9,3.76,18,PC,Yes,6,CALL OF DUTY,Not regular,Paid,2,negative,Excited,Excited to complete level,Yes,No,No,AM,1
+27,Master's Level,Female,3.5,5.0,22,Mobile,Yes,2,FREE FIRE,Regular,Paid,4,positive,Bored,Excited to complete level,Yes,Yes,Yes,AM,0
+20,Bachelor Level,Male,3.0,4.0,20,Mobile,No,2,PES,Regular,Non Paid,4,negative,Excited,Excited to complete level,No,Yes,No,AM,2
+18,Bachelor Level,Female,3.67,4.5,18,Mobile,Yes,6,FIFA,Not regular,Non Paid,2,negative,Bored,Excited to complete level,No,Yes,No,PM,11
+19,Bachelor Level,Female,3.0,3.98,19,PC,Yes,3,COC,Regular,Non Paid,2,positive,Excited,No feeling,No,Yes,No,AM,1
+22,Bachelor Level,Male,2.9,5.0,19,PC,No,5,FREE FIRE,Not regular,Paid,4,negative,Bored,Excited to complete level,Yes,No,Yes,PM,10
+21,Bachelor Level,Female,2.88,4.0,21,PC,No,6,FIFA,Regular,Paid,3,negative,Excited,Stressed,No,Yes,Yes,PM,11
+20,Bachelor Level,Female,3.37,4.75,20,Mobile,Yes,5,PUBG,Not regular,Non Paid,4,negative,Bored,Excited to complete level,No,No,No,AM,1
+21,Bachelor Level,Female,3.0,4.0,20,Mobile,No,5,IGA,Regular,Non Paid,2,negative,Excited,Stressed,Yes,Yes,No,AM,0
+21,Bachelor Level,Female,4.0,3.0,19,PC,Yes,6,FREE FIRE,Not regular,Paid,3,negative,Bored,Stressed,Yes,Yes,No,AM,0
+24,Bachelor Level,Female,4.0,3.0,21,PC,Yes,6,IGA,Not regular,Non Paid,4,negative,Excited,Stressed,Yes,Yes,No,PM,10
+18,Bachelor Level,Female,3.5,5.0,18,Mobile,No,5,CALL OF DUTY,Not regular,Non Paid,3,negative,Excited,Excited to complete level,No,No,No,AM,1
+26,Master's Level,Female,3.2,4.7,24,PC,No,5,PUBG,Not regular,Non Paid,3,negative,Bored,Stressed,Yes,No,No,AM,2
+19,Bachelor Level,Male,3.0,3.38,19,Mobile,No,3,FIFA,Not regular,Paid,3,positive,Bored,Excited to complete level,No,No,Yes,PM,11
+21,Bachelor Level,Female,3.0,5.0,19,PC,No,2,IGA,Regular,Paid,2,negative,Excited,Excited to complete level,Yes,No,Yes,AM,2
+26,Master's Level,Male,3.5,5.0,24,PC,Yes,4,FREE FIRE,Regular,Non Paid,4,negative,Excited,Excited to complete level,Yes,Yes,No,PM,11
+21,Bachelor Level,Male,3.1,4.14,19,Mobile,Yes,6,FIFA,Not regular,Paid,3,negative,Excited,Stressed,No,Yes,No,AM,0
+27,Master's Level,Female,2.09,4.2,20,PC,Yes,6,PUBG,Regular,Non Paid,2,negative,Bored,Stressed,No,Yes,Yes,PM,10
+22,Bachelor Level,Female,3.0,3.0,18,Mobile,No,4,CALL OF DUTY,Regular,Paid,2,negative,Bored,Excited to complete level,Yes,No,No,AM,2
+24,Bachelor Level,Female,3.05,3.6,20,PC,Yes,6,PES,Regular,Paid,4,negative,Bored,Stressed,Yes,Yes,No,AM,1
+24,Bachelor Level,Female,4.0,5.0,18,PC,No,3,PUBG,Not regular,Paid,4,negative,Bored,No feeling,No,Yes,Yes,AM,0
+27,Master's Level,Female,2.52,4.0,21,PC,No,3,IGA,Regular,Non Paid,2,negative,Bored,Stressed,Yes,No,Yes,AM,2
+25,Master's Level,Male,3.0,4.0,23,Mobile,No,6,IGA,Not regular,Non Paid,3,negative,Bored,Excited to complete level,Yes,Yes,No,AM,1
+18,Bachelor Level,Male,3.5,5.0,18,PC,Yes,2,PES,Regular,Non Paid,2,negative,Excited,Excited to complete level,Yes,Yes,No,AM,0
+19,Bachelor Level,Female,3.66,4.83,19,PC,Yes,6,CALL OF DUTY,Not regular,Non Paid,3,negative,Excited,No feeling,No,Yes,Yes,PM,11
+27,Master's Level,Female,2.39,4.0,22,Mobile,No,4,COC,Regular,Paid,4,positive,Excited,Excited to complete level,No,Yes,Yes,PM,11
+21,Bachelor Level,Male,3.5,4.0,20,PC,No,2,IGA,Regular,Paid,2,negative,Excited,Stressed,Yes,Yes,Yes,AM,1
+28,Master's Level,Female,3.1,4.0,24,PC,Yes,4,IGA,Not regular,Paid,4,negative,Excited,Excited to complete level,No,Yes,No,AM,0
+20,Bachelor Level,Male,3.0,3.0,18,PC,No,4,IGA,Regular,Non Paid,4,negative,Excited,Excited to complete level,Yes,No,No,AM,2
+23,Bachelor Level,Male,3.0,4.23,21,PC,Yes,2,PES,Regular,Non Paid,3,positive,Bored,Excited to complete level,Yes,Yes,Yes,AM,1
+21,Bachelor Level,Male,3.4,4.09,18,PC,No,4,PES,Regular,Non Paid,4,positive,Excited,Stressed,No,No,No,AM,1
+24,Bachelor Level,Female,3.1,4.0,21,Mobile,Yes,2,PUBG,Regular,Paid,4,negative,Excited,No feeling,Yes,Yes,No,AM,0
+27,Master's Level,Male,3.01,3.5,22,Mobile,No,4,FREE FIRE,Regular,Non Paid,3,negative,Excited,Excited to complete level,Yes,No,No,AM,2
+19,Bachelor Level,Female,3.0,4.0,18,Mobile,No,3,FREE FIRE,Not regular,Non Paid,3,negative,Bored,No feeling,No,No,Yes,PM,10
+22,Bachelor Level,Female,3.0,4.52,18,Mobile,Yes,5,FREE FIRE,Regular,Non Paid,2,negative,Bored,No feeling,No,Yes,No,PM,11
+19,Bachelor Level,Male,3.87,5.0,19,Mobile,Yes,6,PES,Regular,Paid,3,negative,Bored,Excited to complete level,Yes,No,No,PM,10
+21,Bachelor Level,Male,3.0,4.2,21,Mobile,No,6,COC,Regular,Paid,3,negative,Bored,Stressed,No,No,No,AM,1
+22,Bachelor Level,Female,3.68,5.0,17,Mobile,Yes,2,PUBG,Regular,Non Paid,3,negative,Excited,Stressed,Yes,Yes,No,PM,10
+19,Bachelor Level,Female,3.52,4.66,16,PC,No,4,PUBG,Not regular,Paid,2,negative,Excited,No feeling,No,Yes,Yes,AM,1
+26,Master's Level,Male,2.85,3.48,22,Mobile,Yes,3,PES,Regular,Non Paid,4,negative,Bored,Excited to complete level,Yes,Yes,No,AM,2
+25,Master's Level,Female,3.99,4.01,20,PC,No,4,PES,Not regular,Paid,3,negative,Bored,No feeling,No,No,Yes,PM,10
+24,Master's Level,Female,3.81,3.34,16,Mobile,No,4,IGA,Regular,Paid,4,positive,Excited,Stressed,Yes,No,No,AM,0
+18,Bachelor Level,Female,3.85,4.02,18,PC,No,1,FREE FIRE,Regular,Paid,1,negative,Bored,Excited to complete level,Yes,Yes,Yes,AM,1
+19,Bachelor Level,Female,3.92,3.98,18,Mobile,No,4,IGA,Not regular,Non Paid,2,positive,Bored,No feeling,Yes,No,No,AM,0
+21,Bachelor Level,Female,2.73,3.08,19,PC,Yes,1,PES,Regular,Non Paid,1,negative,Bored,No feeling,No,Yes,No,AM,2
+22,Bachelor Level,Male,3.76,4.37,19,Mobile,Yes,4,COC,Regular,Non Paid,1,negative,Excited,No feeling,No,No,No,AM,1
+23,Bachelor Level,Female,3.97,4.88,19,PC,Yes,1,PUBG,Regular,Non Paid,3,negative,Bored,No feeling,No,No,Yes,AM,1
+22,Bachelor Level,Female,3.77,4.15,19,PC,Yes,2,PES,Not regular,Paid,2,negative,Bored,No feeling,Yes,No,Yes,AM,0
+20,Bachelor Level,Male,3.49,4.13,17,Mobile,Yes,3,FREE FIRE,Regular,Paid,3,negative,Bored,Excited to complete level,No,Yes,No,AM,2
+24,Master's Level,Male,3.05,4.93,22,PC,Yes,2,CALL OF DUTY,Not regular,Paid,3,negative,Bored,Excited to complete level,No,No,No,AM,0
+22,Bachelor Level,Female,2.99,4.68,21,Mobile,No,3,FIFA,Regular,Non Paid,1,negative,Excited,No feeling,No,No,Yes,AM,0
+25,Master's Level,Female,2.88,4.23,19,Mobile,No,1,FIFA,Regular,Paid,1,negative,Excited,Stressed,Yes,Yes,Yes,AM,2
+26,Master's Level,Female,3.96,4.82,17,Mobile,Yes,1,FREE FIRE,Regular,Non Paid,4,negative,Excited,No feeling,Yes,No,No,PM,10
+23,Bachelor Level,Female,2.64,3.84,21,Mobile,No,4,FIFA,Not regular,Non Paid,3,negative,Bored,No feeling,No,No,No,AM,1
+23,Bachelor Level,Male,3.59,4.34,18,PC,No,2,FIFA,Regular,Paid,4,negative,Excited,Stressed,Yes,No,Yes,AM,0
+26,Master's Level,Male,3.43,3.24,16,Mobile,No,3,FREE FIRE,Regular,Paid,3,negative,Bored,No feeling,Yes,No,No,AM,1
+21,Bachelor Level,Female,2.63,4.1,16,PC,No,6,CALL OF DUTY,Regular,Paid,1,positive,Excited,Excited to complete level,No,Yes,No,AM,2
+24,Master's Level,Female,2.65,3.69,16,Mobile,No,5,COC,Regular,Non Paid,4,positive,Excited,Excited to complete level,No,No,No,AM,1
+25,Master's Level,Female,2.94,3.98,21,PC,Yes,3,IGA,Regular,Paid,3,positive,Excited,Excited to complete level,No,No,Yes,AM,0
+22,Bachelor Level,Female,3.35,4.16,17,PC,No,6,FIFA,Not regular,Paid,2,positive,Excited,Stressed,Yes,No,No,AM,2
+24,Master's Level,Male,3.04,4.32,20,Mobile,Yes,2,PUBG,Regular,Non Paid,3,negative,Bored,No feeling,Yes,No,No,PM,10
+24,Master's Level,Male,2.57,4.64,17,PC,Yes,4,PUBG,Not regular,Paid,2,negative,Excited,Excited to complete level,No,Yes,No,AM,0
+21,Bachelor Level,Female,3.8,5.0,16,Mobile,Yes,1,FREE FIRE,Not regular,Paid,4,positive,Bored,No feeling,Yes,No,No,AM,1
+23,Bachelor Level,Male,3.24,4.14,21,PC,No,2,IGA,Regular,Non Paid,1,negative,Bored,No feeling,Yes,No,Yes,AM,1
+18,Bachelor Level,Male,3.86,3.98,16,Mobile,No,4,FREE FIRE,Not regular,Non Paid,1,negative,Excited,No feeling,No,Yes,No,PM,10
+19,Bachelor Level,Male,3.78,3.63,18,PC,No,3,CALL OF DUTY,Not regular,Paid,1,negative,Excited,Stressed,Yes,Yes,No,PM,11
+25,Master's Level,Female,3.71,3.8,20,Mobile,No,5,PES,Not regular,Non Paid,4,negative,Excited,Excited to complete level,Yes,Yes,Yes,AM,1
+20,Bachelor Level,Male,2.58,4.05,19,PC,No,1,CALL OF DUTY,Regular,Non Paid,3,negative,Excited,Stressed,Yes,No,No,PM,11
+26,Master's Level,Female,2.68,4.28,19,Mobile,Yes,3,IGA,Not regular,Non Paid,3,negative,Excited,No feeling,Yes,No,Yes,PM,11
+26,Master's Level,Female,2.75,3.11,17,Mobile,No,2,PUBG,Regular,Paid,2,positive,Bored,Stressed,No,Yes,No,PM,10
+24,Master's Level,Female,3.27,4.29,17,PC,Yes,3,CALL OF DUTY,Regular,Paid,2,negative,Excited,Stressed,No,No,Yes,AM,1
+22,Bachelor Level,Female,3.27,4.33,17,PC,No,1,PES,Not regular,Paid,4,negative,Bored,No feeling,No,Yes,No,PM,10
+20,Bachelor Level,Male,3.12,4.11,18,Mobile,Yes,1,PUBG,Regular,Paid,4,negative,Excited,No feeling,Yes,Yes,No,PM,11
+24,Master's Level,Female,3.85,5.0,18,Mobile,No,5,FIFA,Not regular,Paid,2,positive,Bored,No feeling,Yes,No,Yes,AM,2
+20,Bachelor Level,Male,2.62,3.69,16,PC,No,2,PES,Not regular,Paid,1,negative,Bored,No feeling,Yes,No,Yes,AM,1
+26,Master's Level,Female,2.5,3.69,18,PC,No,4,FIFA,Regular,Non Paid,2,negative,Bored,Stressed,Yes,Yes,Yes,AM,2
+24,Master's Level,Female,3.67,4.02,22,Mobile,Yes,1,FIFA,Not regular,Paid,3,positive,Bored,Stressed,No,No,Yes,AM,2
+19,Bachelor Level,Male,3.0,4.0,19,PC,No,3,FREE FIRE,Regular,Paid,4,positive,Bored,Stressed,Yes,No,Yes,AM,0
+20,Bachelor Level,Female,3.71,4.72,16,Mobile,Yes,4,PUBG,Regular,Paid,2,positive,Excited,Excited to complete level,No,Yes,No,AM,2
+23,Bachelor Level,Male,3.29,5.0,19,Mobile,No,4,IGA,Not regular,Paid,2,negative,Bored,Excited to complete level,Yes,No,Yes,AM,1
+25,Master's Level,Male,3.69,5.0,17,Mobile,Yes,3,PUBG,Regular,Non Paid,4,negative,Excited,Excited to complete level,Yes,No,Yes,AM,1
+24,Master's Level,Female,2.63,4.0,22,Mobile,Yes,1,FREE FIRE,Regular,Paid,3,negative,Excited,Excited to complete level,Yes,Yes,Yes,AM,0
+23,Bachelor Level,Female,3.74,4.57,19,PC,No,1,CALL OF DUTY,Regular,Paid,2,positive,Bored,Excited to complete level,Yes,No,Yes,AM,0
+24,Master's Level,Male,2.72,4.41,19,Mobile,No,4,PES,Regular,Paid,2,negative,Excited,No feeling,Yes,Yes,Yes,AM,1
+21,Bachelor Level,Female,3.55,4.7,20,Mobile,Yes,1,PES,Not regular,Paid,4,negative,Excited,Excited to complete level,Yes,Yes,No,PM,10
+22,Bachelor Level,Male,3.83,3.36,19,PC,Yes,6,PES,Regular,Paid,4,negative,Excited,Stressed,No,No,No,PM,11
+24,Master's Level,Male,3.97,3.04,21,PC,No,3,PUBG,Not regular,Paid,3,negative,Excited,Excited to complete level,No,No,No,PM,10
+22,Bachelor Level,Female,3.68,3.13,17,Mobile,Yes,2,PUBG,Regular,Non Paid,3,negative,Excited,Stressed,Yes,Yes,No,PM,10
+21,Bachelor Level,Female,3.8,4.6,16,Mobile,Yes,1,FREE FIRE,Not regular,Paid,4,positive,Bored,No feeling,Yes,No,No,AM,1
+24,Master's Level,Female,3.85,4.95,18,Mobile,No,5,FIFA,Not regular,Paid,2,positive,Bored,No feeling,Yes,No,Yes,AM,2
+26,Master's Level,Female,3.87,3.69,18,PC,No,4,FIFA,Regular,Non Paid,2,negative,Bored,Stressed,Yes,Yes,Yes,AM,2
+19,Bachelor Level,Male,3.0,3.61,19,PC,No,3,FREE FIRE,Regular,Paid,4,positive,Bored,Stressed,Yes,No,Yes,AM,0
+24,Master's Level,Female,2.63,3.07,22,Mobile,Yes,1,FREE FIRE,Regular,Paid,3,negative,Excited,Excited to complete level,Yes,Yes,Yes,AM,0
+21,Bachelor Level,Female,3.55,5.0,20,Mobile,Yes,1,PES,Not regular,Paid,4,negative,Excited,Excited to complete level,Yes,Yes,No,PM,10
+24,Master's Level,Male,3.97,5.0,21,PC,No,3,PUBG,Not regular,Paid,3,negative,Excited,Excited to complete level,No,No,No,PM,10
