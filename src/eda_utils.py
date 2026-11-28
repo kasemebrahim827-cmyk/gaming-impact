@@ -63,10 +63,11 @@ def plot_discrete_distribution(data: pd.DataFrame, col: str) -> None:
     """Plot an integer-aligned countplot (no artificial gaps) and boxplot."""
     fig, axes = plt.subplots(1, 2, figsize=(13, 4))
 
-    order = sorted(data[col].dropna().unique())
+    order = sorted(data[col].dropna().unique())#whart is mean this line 
     sns.countplot(data=data, x=col, order=order, ax=axes[0], color="#4C72B0")
     axes[0].set_title(f"{col} — Frequency Distribution")
     axes[0].set_ylabel("Count")
+    #fiting the size it 
     for p in axes[0].patches:
         h = int(p.get_height())
         if h > 0:
@@ -78,6 +79,7 @@ def plot_discrete_distribution(data: pd.DataFrame, col: str) -> None:
                 fontsize=8,
             )
 
+    #drae the box blot 
     sns.boxplot(data=data, x=col, ax=axes[1], color="#4C72B0")
     axes[1].set_title(f"{col} — Boxplot")
 
@@ -87,7 +89,7 @@ def plot_discrete_distribution(data: pd.DataFrame, col: str) -> None:
 
 def plot_categorical_grid(
     data: pd.DataFrame, cols: Sequence[str], ncols: int = 3
-) -> None:
+) -> None:#what is mean ->None
     """Plot annotated horizontal countplots for a sequence of categorical columns."""
     nrows = int(np.ceil(len(cols) / ncols))
     fig, axes = plt.subplots(nrows, ncols, figsize=(5.5 * ncols, 4 * nrows))
