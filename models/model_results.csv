@@ -1,0 +1,6 @@
+Model,R²,RMSE,MAE
+Ridge Regression,0.0358,0.5177,0.4163
+Linear Regression,0.0145,0.5234,0.4201
+Random Forest,0.0107,0.5245,0.4274
+Hist Gradient Boosting,-0.0155,0.5314,0.4286
+Gradient Boosting,-0.0215,0.5329,0.4319

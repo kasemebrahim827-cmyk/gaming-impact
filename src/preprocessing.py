@@ -4,7 +4,7 @@ import numpy as np
 
 def audit_dataframe(df: pd.DataFrame, top_n_categories: int = 5, iqr_multiplier: float = 1.5) -> dict:
     """
-    يفحص DataFrame بالكامل من ناحية جودة البيانات واحتياجات التنظيف ويعيد تقريراً منظماً.
+    cheack DataFrame 
     """
     report = {}
 
@@ -45,7 +45,7 @@ def audit_dataframe(df: pd.DataFrame, top_n_categories: int = 5, iqr_multiplier:
             "unique_values_non_null": int(series.nunique(dropna=True)),
         }
 
-        #cheak the iqr =>outliear 
+        #cheak the iqr =>out liear 
         if pd.api.types.is_numeric_dtype(series) and not pd.api.types.is_bool_dtype(series):
             clean_num = series.dropna()
             if len(clean_num) >= 4:
@@ -65,7 +65,7 @@ def audit_dataframe(df: pd.DataFrame, top_n_categories: int = 5, iqr_multiplier:
                     "iqr_upper_bound": upper_bound,
                 }
 
-        #cheak catigorical columns 
+        #check catigorical coulmns 
         if series.dtype == "object" or pd.api.types.is_string_dtype(series):
             non_null_str = series.dropna().astype(str)
 
@@ -75,7 +75,7 @@ def audit_dataframe(df: pd.DataFrame, top_n_categories: int = 5, iqr_multiplier:
                 non_null_str.nunique() - non_null_str.str.lower().nunique()
             )
 
-            # محاولة اكتشاف أرقام مخزنة كنصوص
+           #check storing number as string 
             numeric_convertible = pd.to_numeric(non_null_str, errors="coerce").notna().sum()
             numeric_convertible_pct = round(
                 (numeric_convertible / len(non_null_str)) * 100, 2
